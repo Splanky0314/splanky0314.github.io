@@ -1,11 +1,11 @@
 ---
 layout: post
-title: "[ACK 2026] 한국정보처리학회 구두 발표와 ETRI 원장상 수상"
-subheading: "앵무새 소리 판별 모델 연구 발표 기록"
+title: "[ETRI 원장상 수상] 한국정보처리학회 학술논문발표대회 ACK 2026"
+subheading: "버디버드 앱의 핵심 기술, 앵무새 소리 판별 모델 연구 발표"
 author: Daeun
 categories: AISW_Maestro
 date: 2026-11-24 00:00:00 +0900
-description: "2026년 한국정보처리학회 추계학술발표대회(ACK 2026)에서 앵무새 소리 판별 모델 연구를 발표하고 한국전자통신연구원(ETRI) 원장상을 받은 기록입니다."
+description: "2026년 한국정보처리학회 추계학술발표대회(ACK 2026)에서 앵무새 소리 판별 모델 연구를 주제로, 한국전자통신연구원(ETRI) 원장상을 수상했습니다."
 banner: "https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/AISW_Maestro_background.png"
 image:
   path: "https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-11-24-ack2026-presentation/award-ceremony.jpg"
