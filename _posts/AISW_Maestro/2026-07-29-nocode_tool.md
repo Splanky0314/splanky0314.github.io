@@ -5,7 +5,7 @@ title: '[MAKE] Firestore로 신규 수집된 데이터를 slack 메세지로 전
 subheading: 
 author: Daeun
 categories: AISW_Maestro
-banner: https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/AISW_Maestro_background.png
+banner: https://daeunworld.xyz/CDN/AISW_Maestro/AISW_Maestro_background.png
 tags: AISW마에스트로 17기 2026년 서울센터 버디버드 다희혁
 ---
 
@@ -14,13 +14,13 @@ tags: AISW마에스트로 17기 2026년 서울센터 버디버드 다희혁
 
 ## 피드백을 더 빠르게 확인하기 위하여
 
-![버디버드 지표](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-07-29-make-log/1.jpeg)
+![버디버드 지표](https://daeunworld.xyz/CDN/AISW_Maestro/2026-07-29-make-log/1.jpeg)
 
 버디버드 앱에는 `프로필` 탭에 피드백 창구가 존재합니다. 현재(26.07.29)까지 2명의 앵집사께서 이 창구로 피드백을 남겨주셨습니다.
 
 ### 피드백은 Firebase - Firestore에 기록된다. 
 
-![버디버드 지표](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-07-29-make-log/2.jpeg)
+![버디버드 지표](https://daeunworld.xyz/CDN/AISW_Maestro/2026-07-29-make-log/2.jpeg)
 
 사이트에 들어가서 확인해야 하므로, 즉각즉각 확인이 힘든 문제가 있습니다.
 
@@ -59,12 +59,12 @@ cloud function을 사용하려면 firebase 요금제 업그레이드 필요.
 
 코딩 없이 다양한 앱과 서비스를 연결하여 반복적인 업무를 자동화할 수 있는 노코드(No-code) 플랫폼
 
-![버디버드 지표](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-07-29-make-log/3.jpeg)
+![버디버드 지표](https://daeunworld.xyz/CDN/AISW_Maestro/2026-07-29-make-log/3.jpeg)
 
 Google Cloud Platform에서 여러 API 권한 세팅을 진행해야 한다. 조금 귀찮음이 있습니다. 대략 10분 소요. 
 
 아래와 같이 알림을 보내줍니다.
 
-![버디버드 지표](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-07-29-make-log/4.jpeg)
+![버디버드 지표](https://daeunworld.xyz/CDN/AISW_Maestro/2026-07-29-make-log/4.jpeg)
 
 

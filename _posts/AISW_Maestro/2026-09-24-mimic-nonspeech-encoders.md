@@ -6,9 +6,9 @@ author: Daeun
 categories: AISW_Maestro
 date: 2026-09-24 00:00:00 +0900
 description: "앵무새 mimic과 non_speech를 선형 probe로 분리하는 목표에서 Perch 2.0, ContentVec, HuBERT 세 인코더를 같은 데이터와 방법으로 비교한 기록입니다. 화자 정보를 제거한 ContentVec만 계정 내 분리도가 뚜렷이 높았고, 최고 인코더도 상한 0.65 수준임을 확인했습니다."
-banner: "https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/AISW_Maestro_background.png"
+banner: "https://daeunworld.xyz/CDN/AISW_Maestro/AISW_Maestro_background.png"
 image:
-  path: "https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-09-24-mimic-nonspeech-encoders/fig_headline_macro_auc.png"
+  path: "https://daeunworld.xyz/CDN/AISW_Maestro/2026-09-24-mimic-nonspeech-encoders/fig_headline_macro_auc.png"
   alt: "인코더별 계정 내 분리도, ContentVec만 약 0.10 더 높다"
 tags: AISW마에스트로 17기 2026년 서울센터 버디버드 다희혁 앵무새 mimic non_speech 인코더 Perch ContentVec HuBERT 선형probe 화자disentanglement account-macro
 ---
@@ -128,9 +128,9 @@ AUC가 0.55 안팎으로, 사실상 무작위에 가깝다.
 | AUC | 0.553 |
 
 
-![Perch 2.0 점수 분포](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-09-24-mimic-nonspeech-encoders/fig_dist_perch.png)
+![Perch 2.0 점수 분포](https://daeunworld.xyz/CDN/AISW_Maestro/2026-09-24-mimic-nonspeech-encoders/fig_dist_perch.png)
 
-![Perch 2.0 confusion matrix](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-09-24-mimic-nonspeech-encoders/fig_cm_perch.png)
+![Perch 2.0 confusion matrix](https://daeunworld.xyz/CDN/AISW_Maestro/2026-09-24-mimic-nonspeech-encoders/fig_cm_perch.png)
 
 
 
@@ -164,9 +164,9 @@ ContentVec은 Perch보다 분리도가 높다. `AUC가 0.652`로 약 0.10 상승
 
 
 
-![ContentVec 점수 분포](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-09-24-mimic-nonspeech-encoders/fig_dist_contentvec.png)
+![ContentVec 점수 분포](https://daeunworld.xyz/CDN/AISW_Maestro/2026-09-24-mimic-nonspeech-encoders/fig_dist_contentvec.png)
 
-![ContentVec confusion matrix](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-09-24-mimic-nonspeech-encoders/fig_cm_contentvec.png)
+![ContentVec confusion matrix](https://daeunworld.xyz/CDN/AISW_Maestro/2026-09-24-mimic-nonspeech-encoders/fig_cm_contentvec.png)
 
 
 
@@ -188,15 +188,15 @@ AUC가 0.55 안팎으로 Perch와 비슷하다. 
 
 
 
-![HuBERT 점수 분포](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-09-24-mimic-nonspeech-encoders/fig_dist_hubert.png)
+![HuBERT 점수 분포](https://daeunworld.xyz/CDN/AISW_Maestro/2026-09-24-mimic-nonspeech-encoders/fig_dist_hubert.png)
 
-![HuBERT confusion matrix](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-09-24-mimic-nonspeech-encoders/fig_cm_hubert.png)
+![HuBERT confusion matrix](https://daeunworld.xyz/CDN/AISW_Maestro/2026-09-24-mimic-nonspeech-encoders/fig_cm_hubert.png)
 
 
 
 ## 5. 종합 결과
 
-![인코더별 계정 내 분리도](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-09-24-mimic-nonspeech-encoders/fig_headline_macro_auc.png)
+![인코더별 계정 내 분리도](https://daeunworld.xyz/CDN/AISW_Maestro/2026-09-24-mimic-nonspeech-encoders/fig_headline_macro_auc.png)
 
 
 | 인코더                   | account-macro AUC |
@@ -210,10 +210,10 @@ AUC가 0.55 안팎으로 Perch와 비슷하다. 
 
 레이어를 변경하며 확인해도 결론은 같다. ContentVec 곡선만 Perch와 HuBERT보다 위에 있다.
 
-![레이어별 분리도](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-09-24-mimic-nonspeech-encoders/fig_layer_sweep.png)
+![레이어별 분리도](https://daeunworld.xyz/CDN/AISW_Maestro/2026-09-24-mimic-nonspeech-encoders/fig_layer_sweep.png)
 
 
 
-![세 인코더가 보존하거나 제거하는 정보](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-09-24-mimic-nonspeech-encoders/fig_mechanism.png)
+![세 인코더가 보존하거나 제거하는 정보](https://daeunworld.xyz/CDN/AISW_Maestro/2026-09-24-mimic-nonspeech-encoders/fig_mechanism.png)
 
 이후에는 보호자 기준음성과 앵무새 소리가 같은 단어인지 비교하는 방법을 검토했다. 임베딩의 비교 공간을 학습하는 [Cross Species Metric Learning](https://daeunworld.xyz/aisw_maestro/2026/10/01/cross-species-metric-learning.html)과, 사람 기준음성을 평균 벡터로 만드는 [사람 기준음성 프로토타입](https://daeunworld.xyz/aisw_maestro/2026/10/01/annyeong-prototype-probe.html)에 각각 실험 결과를 정리했다.

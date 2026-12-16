@@ -5,7 +5,7 @@ title: "[버디버드] 앵무새 소리 여부 판별 모델(parrot-sound_gate) 
 subheading:
 author: Daeun
 categories: AISW_Maestro
-banner: https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/AISW_Maestro_background.png
+banner: https://daeunworld.xyz/CDN/AISW_Maestro/AISW_Maestro_background.png
 tags: AISW마에스트로 17기 2026년 서울센터 버디버드 다희혁 앵무새 앵무새_소리_여부_판별_모델
 ---
 `버디버드`라는 앵무새에게 말을 가르치는 서비스를 개발중입니다.

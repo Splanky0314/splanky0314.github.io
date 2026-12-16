@@ -6,7 +6,7 @@ author: Daeun
 categories: AISW_Maestro
 date: 2026-09-23 00:00:00 +0900
 description: "buddybird 앵무새 단어 모사 판정 파이프라인의 전체 구조와 단계별 개발 현황 기록입니다. 확정된 음량 게이트·앵무 소리 판별 게이트(v2.0.0)와 연구 중인 모사 성공 판정 단계의 난관·후보 방법론 4가지를 정리했습니다."
-banner: "https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/AISW_Maestro_background.png"
+banner: "https://daeunworld.xyz/CDN/AISW_Maestro/AISW_Maestro_background.png"
 image:
   path: "https://raw.githubusercontent.com/Splanky0314/CDN/main/AISW_Maestro/2026-09-23-parrot-mimicry-pipeline-status/fig1_pipeline.png"
   alt: "파이프라인 개요"

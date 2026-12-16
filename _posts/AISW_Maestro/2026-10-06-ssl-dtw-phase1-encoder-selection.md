@@ -6,9 +6,9 @@ author: Daeun
 categories: AISW_Maestro
 date: 2026-10-06 00:00:00 +0900
 description: "앵무새가 보호자의 단어를 따라 했는지 판정하는 SSL DTW 방법론에서 사전학습 음성 인코더 9개를 같은 조건으로 비교한 기록입니다. 한국어를 학습한 인코더를 포함해도 단어 구분 AUC는 0.76을 넘지 못했고, ContentVec 레이어 8을 채택했습니다."
-banner: "https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/AISW_Maestro_background.png"
+banner: "https://daeunworld.xyz/CDN/AISW_Maestro/AISW_Maestro_background.png"
 image:
-  path: "https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-10-06-ssl-dtw-phase1-encoder-selection/E2_headline.png"
+  path: "https://daeunworld.xyz/CDN/AISW_Maestro/2026-10-06-ssl-dtw-phase1-encoder-selection/E2_headline.png"
   alt: "인코더별 non_speech 분리, 단어 구분, 4b AUC"
 tags: AISW마에스트로 17기 2026년 서울센터 버디버드 다희혁 앵무새 mimic non_speech SSL DTW ContentVec HuBERT Whisper mHuBERT 인코더 AUC
 ---
@@ -29,7 +29,7 @@ SSL DTW는 앵무새가 보호자의 단어를 따라 했는지 판정하는 방
 - **한국어 학습 효과 미확인**
   - 한국어를 학습한 인코더 4개도 단어 구분이 ContentVec보다 일관되게 높지 않음
 
-![인코더별 non_speech 분리, 단어 구분, 4b AUC](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-10-06-ssl-dtw-phase1-encoder-selection/E2_headline.png)
+![인코더별 non_speech 분리, 단어 구분, 4b AUC](https://daeunworld.xyz/CDN/AISW_Maestro/2026-10-06-ssl-dtw-phase1-encoder-selection/E2_headline.png)
 
 그림 1. 인코더별 non_speech 분리, 단어 구분, 채택 기준의 AUC. 오차 막대는 95% 신뢰구간이다.
 
@@ -220,7 +220,7 @@ DTW는 두 모드를 모두 계산한다.
 ContentVec보다 4b가 신뢰구간 밖으로 높은 인코더는 없다. 규칙 2(항목 3)에서 ContentVec은 full 2위, subsequence 1위다.
 full 1위인 HuBERT 한국어는 subsequence에서 7위이고 ContentVec보다 구간 밖으로 낮다. 두 모드 모두에서 상위인 ContentVec을 채택했다.
 
-![인코더별 4b와 항목 3 AUC 신뢰구간](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-10-06-ssl-dtw-phase1-encoder-selection/F4_ci_intervals.png)
+![인코더별 4b와 항목 3 AUC 신뢰구간](https://daeunworld.xyz/CDN/AISW_Maestro/2026-10-06-ssl-dtw-phase1-encoder-selection/F4_ci_intervals.png)
 
 그림 2. 인코더별 4b(위)와 항목 3(아래) AUC와 95% 신뢰구간. pooled 구성, 주 단어 평균이다.
 
@@ -273,7 +273,7 @@ AUC는 전 구간의 평균이라 운영점인 낮은 오통과율 구간의 우
 
 ### 3-6. 단어 구분이 어려운 이유
 
-![안녕 기준음성과 비교한 범주별 점수 분포](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-10-06-ssl-dtw-phase1-encoder-selection/F6_score_distributions.png)
+![안녕 기준음성과 비교한 범주별 점수 분포](https://daeunworld.xyz/CDN/AISW_Maestro/2026-10-06-ssl-dtw-phase1-encoder-selection/F6_score_distributions.png)
 
 그림 3. '안녕' 기준음성과 비교한 범주별 trial 점수 분포. pooled 4b 상위 4개 인코더와 MFCC 대조군이다.
 

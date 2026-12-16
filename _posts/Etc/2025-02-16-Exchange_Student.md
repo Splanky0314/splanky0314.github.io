@@ -4,7 +4,7 @@ title: "[교환학생 합격🥳] University at Buffalo(SUNY, UB)"
 subheading:
 author: Daeun
 categories: Etc
-banner: https://cdn.jsdelivr.net/gh/splanky0314/CDN/Etc/2025-02-16-Exchange_Student/UB1.png
+banner: https://daeunworld.xyz/CDN/Etc/2025-02-16-Exchange_Student/UB1.png
 tags: 교환학생 서강대 UB SUNY
 ---
 
@@ -12,7 +12,7 @@ tags: 교환학생 서강대 UB SUNY
 
 필리핀에서 알바하다가 확인한 합격 메세지!
 
-![University at Buffalo Exchange Student](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Etc/2025-02-16-Exchange_Student/saint1.png)
+![University at Buffalo Exchange Student](https://daeunworld.xyz/CDN/Etc/2025-02-16-Exchange_Student/saint1.png)
 
 나 교환학생 간다~ 🥳🥳🥳🥳🥳
 
@@ -26,13 +26,13 @@ UB는 뉴욕주립대 중 하나로, 캐나다와 미국의 국경 부근에 위
 
 동그라미 친 곳이다!
 
-![University at Buffalo Exchange Student](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Etc/2025-02-16-Exchange_Student/map1.png)
+![University at Buffalo Exchange Student](https://daeunworld.xyz/CDN/Etc/2025-02-16-Exchange_Student/map1.png)
 
 캠퍼스가 3개(North, South, Downtown)이다. 각 캠퍼스를 왕복하는 셔틀을 학교에서 운영한다고 한다.
 
-![University at Buffalo Exchange Student](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Etc/2025-02-16-Exchange_Student/map2.png)
+![University at Buffalo Exchange Student](https://daeunworld.xyz/CDN/Etc/2025-02-16-Exchange_Student/map2.png)
 
-![University at Buffalo Exchange Student](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Etc/2025-02-16-Exchange_Student/map3.png)
+![University at Buffalo Exchange Student](https://daeunworld.xyz/CDN/Etc/2025-02-16-Exchange_Student/map3.png)
 
 UB는 컴퓨터공학으로 유명한 학교이기도 하다.
 
@@ -40,11 +40,11 @@ UB는 컴퓨터공학으로 유명한 학교이기도 하다.
 
 미국 아니랄까봐 규모가 엄청나다... 학생 수도 3만을 넘는다. 서강대 다니다가 저기 가면 적응 안될 것 같다. 
 
-![University at Buffalo Exchange Student](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Etc/2025-02-16-Exchange_Student/UB1.png)
+![University at Buffalo Exchange Student](https://daeunworld.xyz/CDN/Etc/2025-02-16-Exchange_Student/UB1.png)
 
-![University at Buffalo Exchange Student](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Etc/2025-02-16-Exchange_Student/UB2.png)
+![University at Buffalo Exchange Student](https://daeunworld.xyz/CDN/Etc/2025-02-16-Exchange_Student/UB2.png)
 
-![University at Buffalo Exchange Student](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Etc/2025-02-16-Exchange_Student/UB3.png)
+![University at Buffalo Exchange Student](https://daeunworld.xyz/CDN/Etc/2025-02-16-Exchange_Student/UB3.png)
 
 ## 교환 학생을 결정하게 된 계기
 
@@ -69,7 +69,7 @@ UB는 컴퓨터공학으로 유명한 학교이기도 하다.
 
 한국과는 다른 풍경을 사진으로 볼 수록, 미국이 점점 궁금해진다.
 
-![University at Buffalo Exchange Student](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Etc/2025-02-16-Exchange_Student/city.jpg)
+![University at Buffalo Exchange Student](https://daeunworld.xyz/CDN/Etc/2025-02-16-Exchange_Student/city.jpg)
 
 주말이나 연휴, 공강 이용해서 최대한 돌아다녀 볼 생각이다. 
 
@@ -128,13 +128,13 @@ UB는 컴퓨터공학으로 유명한 학교이기도 하다.
 
 인스타를 보다 보면, 저런 끝내주는 풍경을 보면서 보드를 타는 사람들이 보인다. 
 
-![University at Buffalo Exchange Student](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Etc/2025-02-16-Exchange_Student/1.jpg)
+![University at Buffalo Exchange Student](https://daeunworld.xyz/CDN/Etc/2025-02-16-Exchange_Student/1.jpg)
 
-![University at Buffalo Exchange Student](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Etc/2025-02-16-Exchange_Student/2.jpg)
+![University at Buffalo Exchange Student](https://daeunworld.xyz/CDN/Etc/2025-02-16-Exchange_Student/2.jpg)
 
 UB는 북부에 위치하고 있어서 겨울이 길고 춥다. 그 말은 즉, 스키 스팟이 많다는 뜻!
 
-![University at Buffalo Exchange Student](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Etc/2025-02-16-Exchange_Student/map_ski.png)
+![University at Buffalo Exchange Student](https://daeunworld.xyz/CDN/Etc/2025-02-16-Exchange_Student/map_ski.png)
 
 한국에서는 아무래도 불가능한 풍경이다. 미국 있을 때 보드타러 여행을 한번 다녀오고 싶다.
 

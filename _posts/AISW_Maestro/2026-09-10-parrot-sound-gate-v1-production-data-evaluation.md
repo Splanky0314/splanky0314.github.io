@@ -6,7 +6,7 @@ author: Daeun
 categories: AISW_Maestro
 date: 2026-09-10 00:00:00 +0900
 description: "parrot-sound-gate v1.0.0을 신규 실데이터 15,879클립으로 평가해 앵무 recall 98.4%, 비앵무 FAR 11.5%의 원인을 분석하고 운영 임계값과 대형조 모사 데이터의 문제를 정리했습니다."
-banner: "https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/AISW_Maestro_background.png"
+banner: "https://daeunworld.xyz/CDN/AISW_Maestro/AISW_Maestro_background.png"
 tags: AISW마에스트로 17기 2026년 서울센터 버디버드 다희혁 앵무새 parrot_sound_gate Perch_2.0 모델_평가 운영_임계값 recall FAR
 ---
 
@@ -96,7 +96,7 @@ v1.0.0를 프리즈한 이후, 데이터가 기존 2,318클립 → 18,197클립�
 
 
 
-![기존 데이터 confusion matrix](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-09-10-parrot-sound-gate-v1-production-data-evaluation/cm_old.png)
+![기존 데이터 confusion matrix](https://daeunworld.xyz/CDN/AISW_Maestro/2026-09-10-parrot-sound-gate-v1-production-data-evaluation/cm_old.png)
 
 
 
@@ -104,7 +104,7 @@ v1.0.0를 프리즈한 이후, 데이터가 기존 2,318클립 → 18,197클립�
 
 
 
-![신규 데이터 confusion matrix](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-09-10-parrot-sound-gate-v1-production-data-evaluation/cm_new-labels-20260910.png)
+![신규 데이터 confusion matrix](https://daeunworld.xyz/CDN/AISW_Maestro/2026-09-10-parrot-sound-gate-v1-production-data-evaluation/cm_new-labels-20260910.png)
 
 
 
@@ -114,7 +114,7 @@ v1.0.0를 프리즈한 이후, 데이터가 기존 2,318클립 → 18,197클립�
 
 ### 3-3. 점수 분포로 본 원인
 
-![신규 데이터 점수 분포](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-09-10-parrot-sound-gate-v1-production-data-evaluation/score_dist_new-labels-20260910.png)
+![신규 데이터 점수 분포](https://daeunworld.xyz/CDN/AISW_Maestro/2026-09-10-parrot-sound-gate-v1-production-data-evaluation/score_dist_new-labels-20260910.png)
 
 
 
@@ -197,7 +197,7 @@ v1.0.0를 프리즈한 이후, 데이터가 기존 2,318클립 → 18,197클립�
 - 앵무/비앵무 구분 성능 유지: AUC 0.992
   - 임계값 설정이 문제일 뿐, 앵무 클립과 비앵무 클립은 서로 구분되어 있음.
 
-![버킷별 오통과율](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-09-10-parrot-sound-gate-v1-production-data-evaluation/far_buckets-labels-20260910.png)
+![버킷별 오통과율](https://daeunworld.xyz/CDN/AISW_Maestro/2026-09-10-parrot-sound-gate-v1-production-data-evaluation/far_buckets-labels-20260910.png)
 
 *그림 1: 비앵무 버킷별 오통과율. 초록 막대가 기존 데이터, 파랑 막대가 신규 데이터다. 기존 데이터는 대부분 학습에 포함되어 목표 이내이고, 신규 데이터는 세 버킷 모두 점선을 초과한다. 점선 2%는 사람 음성 전체 FAR의 v1 설계 목표이며 버킷별로는 참고 기준이다.*
 

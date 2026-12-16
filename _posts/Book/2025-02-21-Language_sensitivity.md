@@ -4,7 +4,7 @@ title: '[도서 추천📖] 신지영 교수의 언어감수성 수업'
 subheading: 
 author: Daeun
 categories: Book
-banner: https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-02-21-Language_sensitivity/1.png
+banner: https://daeunworld.xyz/CDN/Book/2025-02-21-Language_sensitivity/1.png
 tags: 신지영 언어감수성 언어감수성수업 언어학 말하기 소통 
 
 ---
@@ -13,7 +13,7 @@ tags: 신지영 언어감수성 언어감수성수업 언어학 말하기 소통
 
 하루 만에 다 읽은 몇 안되는 책 중 하나이다. 이렇게까지 공감이 많이 되는 책은 처음이다. 
 
-![신지영교수의 언어감수성 수업](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-02-21-Language_sensitivity/1.png)
+![신지영교수의 언어감수성 수업](https://daeunworld.xyz/CDN/Book/2025-02-21-Language_sensitivity/1.png)
 
 
 저자는 본인의 경험, 주변 지인의 경험을 틈틈이 풀어낸다. 아버지와 딸 사이의 소통에 대한 사례도, 회식자리에서 발언권을 독점하고 혼자 떠드는 사람의 이야기도 있다. **독자들이 겪고 넘어갔을 법한 상황에서 저자는 상황을 소통의 관점에서 분석하고 어떤 소통의 자세를 가져야 하는지 조언한다.**  
@@ -119,18 +119,18 @@ tags: 신지영 언어감수성 언어감수성수업 언어학 말하기 소통
 
 읽고 소름 돋았던 파트다. 
 
-![신지영교수의 언어감수성 수업](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-02-21-Language_sensitivity/2.jpg)
+![신지영교수의 언어감수성 수업](https://daeunworld.xyz/CDN/Book/2025-02-21-Language_sensitivity/2.jpg)
 
 ### 미래의 내가 기억했으면 하는 구절
 
-![신지영교수의 언어감수성 수업](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-02-21-Language_sensitivity/3.jpg)
+![신지영교수의 언어감수성 수업](https://daeunworld.xyz/CDN/Book/2025-02-21-Language_sensitivity/3.jpg)
 
 > 말을 고칠 수 있는 나이에는 발언권이 없고,
 > 발언권이 생긴 나이에는 말을 고치기가 어렵다.
 
 ### 한국어의 특징과 소통 문화
 
-![신지영교수의 언어감수성 수업](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-02-21-Language_sensitivity/4.jpg)
+![신지영교수의 언어감수성 수업](https://daeunworld.xyz/CDN/Book/2025-02-21-Language_sensitivity/4.jpg)
 
 ## 총평
 

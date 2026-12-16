@@ -6,9 +6,9 @@ author: Daeun
 categories: AISW_Maestro
 date: 2026-09-12 00:00:00 +0900
 description: "S3 운영 오디오를 클립 단위로 정리하고, 자동 판정과 라벨링 대기열을 활용해 구조화 라벨을 만드는 과정을 소개합니다."
-banner: "https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/AISW_Maestro_background.png"
+banner: "https://daeunworld.xyz/CDN/AISW_Maestro/AISW_Maestro_background.png"
 image:
-  path: "https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-09-12-buddybird-data-labeling-system/clip-labeling-pipeline.png"
+  path: "https://daeunworld.xyz/CDN/AISW_Maestro/2026-09-12-buddybird-data-labeling-system/clip-labeling-pipeline.png"
   alt: "S3 원본 오디오부터 라벨 원장과 후속 데이터 생성까지 나타낸 클립 라벨링 절차"
 tags: AISW마에스트로 17기 2026년 서울센터 버디버드 다희혁 오디오_라벨링 S3 데이터셋 manifest 라벨링_담당자_판정
 ---
@@ -17,7 +17,7 @@ tags: AISW마에스트로 17기 2026년 서울센터 버디버드 다희혁 오�
 
 
 
-![S3 원본 오디오부터 라벨 원장과 후속 데이터 생성까지 나타낸 클립 라벨링 절차](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-09-12-buddybird-data-labeling-system/clip-labeling-pipeline.png)
+![S3 원본 오디오부터 라벨 원장과 후속 데이터 생성까지 나타낸 클립 라벨링 절차](https://daeunworld.xyz/CDN/AISW_Maestro/2026-09-12-buddybird-data-labeling-system/clip-labeling-pipeline.png)
 
 
 
@@ -71,7 +71,7 @@ tags: AISW마에스트로 17기 2026년 서울센터 버디버드 다희혁 오�
 
 웹 UI는 한 화면에서 재생, 라벨 선택, 메모 작성, 저장을 완료하도록 구성했다. 라벨링 담당자는 숫자 키 프리셋으로 자주 사용하는 라벨 조합을 선택한다. 한 클립에서 여러 특성을 확인하면 라벨링 담당자가 라벨 행을 추가한다.
 
-![가상 데이터로 렌더링한 오디오 클립 라벨링 UI](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-09-12-buddybird-data-labeling-system/clip-labeling-ui.png)
+![가상 데이터로 렌더링한 오디오 클립 라벨링 UI](https://daeunworld.xyz/CDN/AISW_Maestro/2026-09-12-buddybird-data-labeling-system/clip-labeling-ui.png)
 
 *그림 2: 실제 UI 구조를 가상 식별자와 가상 파형으로 렌더링한 화면*
 
@@ -183,6 +183,6 @@ tags: AISW마에스트로 17기 2026년 서울센터 버디버드 다희혁 오�
 
 
 
-![버디버드 백오피스의 오디오 캡처 라벨 목록](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-09-12-buddybird-data-labeling-system/backoffice-audio-captures.png)
+![버디버드 백오피스의 오디오 캡처 라벨 목록](https://daeunworld.xyz/CDN/AISW_Maestro/2026-09-12-buddybird-data-labeling-system/backoffice-audio-captures.png)
 
 *그림 4: 라벨 결과를 확인할 수 있는 버디버드 백오피스 화면*

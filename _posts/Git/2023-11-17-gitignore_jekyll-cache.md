@@ -12,18 +12,18 @@ tags: Git
 
 github page의 yml을 수정하고 푸쉬하려고 보니 `./jekyll-cache/` 경로에 복잡하게 생긴 파일이 추가되어 있었습니다.
 
-![git 특정 파일, 폴더의 커밋 기록 모두 삭제하기](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Git/2023-11-17-gitignore_jekyll-cache/1.jpg)
+![git 특정 파일, 폴더의 커밋 기록 모두 삭제하기](https://daeunworld.xyz/CDN/Git/2023-11-17-gitignore_jekyll-cache/1.jpg)
 
 ## 뭔가... github에 올라가면 안될 것 같은 느낌
 
 직관적으로 `.gitignore`에 있어야 할 친구 같은 느낌이었습니다. 파일앞에 `.`도 붙어있고요. 
 
-![git 특정 파일, 폴더의 커밋 기록 모두 삭제하기](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Git/2023-11-17-gitignore_jekyll-cache/2.png)
+![git 특정 파일, 폴더의 커밋 기록 모두 삭제하기](https://daeunworld.xyz/CDN/Git/2023-11-17-gitignore_jekyll-cache/2.png)
 
 
 그리고 파일을 열어봤더니.....?!
 
-![git 특정 파일, 폴더의 커밋 기록 모두 삭제하기](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Git/2023-11-17-gitignore_jekyll-cache/3.jpg)
+![git 특정 파일, 폴더의 커밋 기록 모두 삭제하기](https://daeunworld.xyz/CDN/Git/2023-11-17-gitignore_jekyll-cache/3.jpg)
 
 왜 gitignore에 있는데 커밋에 반영된거지....??
 
@@ -35,7 +35,7 @@ git의 경우 한번 add & commit이 되면 그 뒤에 gitignore에 등록이 �
 
 github을 보시면 gitignore에도 불구하고 파일이 업로드된 모습을 볼 수 있습니다.
 
-![git 특정 파일, 폴더의 커밋 기록 모두 삭제하기](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Git/2023-11-17-gitignore_jekyll-cache/4.png)
+![git 특정 파일, 폴더의 커밋 기록 모두 삭제하기](https://daeunworld.xyz/CDN/Git/2023-11-17-gitignore_jekyll-cache/4.png)
 
 ## 그래서 `.jekyll-cache`는 깃헙에 올라가도 되는 건가요?
 
@@ -69,9 +69,9 @@ git filter-branch -f --index-filter "git rm -r --cached --ignore-unmatch .jekyll
 
 처음에 경고가 뜨고 좀 기다리면 아래처럼 제거가 됩니다. 저는 몇 분 걸렸습니다.
 
-![git 특정 파일, 폴더의 커밋 기록 모두 삭제하기](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Git/2023-11-17-gitignore_jekyll-cache/5.png)
+![git 특정 파일, 폴더의 커밋 기록 모두 삭제하기](https://daeunworld.xyz/CDN/Git/2023-11-17-gitignore_jekyll-cache/5.png)
 
-![git 특정 파일, 폴더의 커밋 기록 모두 삭제하기](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Git/2023-11-17-gitignore_jekyll-cache/6.png)
+![git 특정 파일, 폴더의 커밋 기록 모두 삭제하기](https://daeunworld.xyz/CDN/Git/2023-11-17-gitignore_jekyll-cache/6.png)
 
 명령어 실행이 끝났습니다.
 
@@ -83,13 +83,13 @@ git filter-branch -f --index-filter "git rm -r --cached --ignore-unmatch .jekyll
 git push --force --all
 ```
 
-![git 특정 파일, 폴더의 커밋 기록 모두 삭제하기](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Git/2023-11-17-gitignore_jekyll-cache/7.png)
+![git 특정 파일, 폴더의 커밋 기록 모두 삭제하기](https://daeunworld.xyz/CDN/Git/2023-11-17-gitignore_jekyll-cache/7.png)
   
 역시 변경사항이 많아서 push도 오래 걸립니다.
  
 ## 해결 완료
 
-![git 특정 파일, 폴더의 커밋 기록 모두 삭제하기](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Git/2023-11-17-gitignore_jekyll-cache/8.png)
+![git 특정 파일, 폴더의 커밋 기록 모두 삭제하기](https://daeunworld.xyz/CDN/Git/2023-11-17-gitignore_jekyll-cache/8.png)
 
 
 jekyll-cache 파일이 사라진 모습을 볼 수 있습니다!

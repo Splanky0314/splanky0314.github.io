@@ -6,9 +6,9 @@ author: Daeun
 categories: AISW_Maestro
 date: 2026-10-08 00:00:00 +0900
 description: "앵무새가 보호자의 단어를 따라 했는지 판정하는 SSL DTW 방법론의 운영 정책 4개를 같은 쌍 점수 행렬에서 비교한 기록입니다. DTW 모드는 full, 기준음성은 보호자 녹음에 다른 계정 녹음을 더한 20개 세트로 정했고, 점수 정규화는 Phase 3로 넘겼습니다."
-banner: "https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/AISW_Maestro_background.png"
+banner: "https://daeunworld.xyz/CDN/AISW_Maestro/AISW_Maestro_background.png"
 image:
-  path: "https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-10-08-ssl-dtw-phase2-policy-decision/B1_headline.png"
+  path: "https://daeunworld.xyz/CDN/AISW_Maestro/2026-10-08-ssl-dtw-phase2-policy-decision/B1_headline.png"
   alt: "정책 축 4개의 항목 4a와 신뢰구간"
 tags: AISW마에스트로 17기 2026년 서울센터 버디버드 다희혁 앵무새 mimic non_speech SSL DTW ContentVec 기준음성 정규화 AUC
 ---
@@ -27,7 +27,7 @@ SSL DTW는 앵무새가 보호자의 단어를 따라 했는지 판정하는 방
 | 기준음성 구성과 개수 | 보호자 녹음 전부에 다른 계정 녹음을 계정당 최대 2개씩 더해 20개 세트 | pooled 전부보다 항목 4a 0.857 → 0.866. 녹음 3개 이상 계정만 좋아지고 다른 계정은 손해 없음 |
 | 점수 정규화 | Phase 3에서 원점수와 백분위 T-norm 중 결정 | AUC로는 갈리지 않고, 차이는 임계값을 다른 계정에 적용할 때 드러남 |
 
-![정책 축 4개의 항목 4a와 신뢰구간](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-10-08-ssl-dtw-phase2-policy-decision/B1_headline.png)
+![정책 축 4개의 항목 4a와 신뢰구간](https://daeunworld.xyz/CDN/AISW_Maestro/2026-10-08-ssl-dtw-phase2-policy-decision/B1_headline.png)
 
 그림 1. 정책 축 4개의 항목 4a 주 단어 평균. 오차 막대는 계정 단위 부트스트랩 95% 신뢰구간이다.
 
@@ -231,7 +231,7 @@ subsequence의 항목 2 차이는 -0.142 [-0.212, -0.060]으로 own-ref가 신�
 
 ### 3-3. 기준음성 개수
 
-![기준음성 개수에 따른 항목 4a, pooled와 own-ref](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-10-08-ssl-dtw-phase2-policy-decision/B3_refcount.png)
+![기준음성 개수에 따른 항목 4a, pooled와 own-ref](https://daeunworld.xyz/CDN/AISW_Maestro/2026-10-08-ssl-dtw-phase2-policy-decision/B3_refcount.png)
 
 그림 2. 기준음성 개수에 따른 항목 4a, 원점수. 선은 기준음성 추출 seed의 평균, 띠는 그 표준편차, 점선은 계정 단위 부트스트랩 95% 신뢰구간이다.
 
@@ -346,7 +346,7 @@ pooled에서 가져오는 규칙은 두 가지를 비교했다. 무작위 추출
 
 ### 3-4. 점수 정규화
 
-![정규화별 항목 4a와 신뢰구간, pooled와 own-ref](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-10-08-ssl-dtw-phase2-policy-decision/B4_normalization.png)
+![정규화별 항목 4a와 신뢰구간, pooled와 own-ref](https://daeunworld.xyz/CDN/AISW_Maestro/2026-10-08-ssl-dtw-phase2-policy-decision/B4_normalization.png)
 
 그림 3. 정규화별 항목 4a 주 단어 평균. 왼쪽은 pooled, 오른쪽은 own-ref다. 검정은 full DTW, 빨강은 subsequence DTW다. 동그라미는 항목 4a의 점 추정이고 가로 막대는 계정 단위 부트스트랩 95% 신뢰구간이다. 세로 점선은 full 원점수의 항목 4a이며, 점선 오른쪽에 있는 동그라미가 원점수보다 높은 정규화다.
 
@@ -416,7 +416,7 @@ AUC는 가능한 모든 임계값에서의 분리 성능을 평균한 값이라,
 점수 수준이 높은 계정에서는 non_speech까지 임계값을 넘고, 낮은 계정에서는 mimic까지 걸러진다.
 그래서 계정 간 점수 일치도를 분산비와 계정별 AUC 최소값으로 따로 측정했다.
 
-![정규화 9가지의 계정과 단어별 점수 중앙값](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-10-08-ssl-dtw-phase2-policy-decision/B2_alignment.png)
+![정규화 9가지의 계정과 단어별 점수 중앙값](https://daeunworld.xyz/CDN/AISW_Maestro/2026-10-08-ssl-dtw-phase2-policy-decision/B2_alignment.png)
 
 그림 4. 정규화 9가지에서 계정과 단어 쌍마다 positive 점수 중앙값 대 같은 계정 non_speech 점수 중앙값. pooled, full, 개수 전부.
 

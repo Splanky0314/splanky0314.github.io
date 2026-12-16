@@ -4,7 +4,7 @@ title: "[C/C++] [BOJ1325 효율적인 해킹] Cycle 항상 조심😅"
 subheading: 
 author: Daeun
 categories: Problem_Solving
-banner: https://cdn.jsdelivr.net/gh/splanky0314/CDN/Problem_Solving/2024-07-02-Graph_Cycle/1.jpg
+banner: https://daeunworld.xyz/CDN/Problem_Solving/2024-07-02-Graph_Cycle/1.jpg
 tags: BOJ boj1325 BFS DFS 탐색 그래프 graph dp 메모제이션
 ---
 
@@ -12,7 +12,7 @@ tags: BOJ boj1325 BFS DFS 탐색 그래프 graph dp 메모제이션
 
 실버라고 얕보고 있었는데, 생각할 거리가 있는 문제였다..
 
-![BOJ1325 효율적인 해킹](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Problem_Solving/2024-07-02-Graph_Cycle/0.png)
+![BOJ1325 효율적인 해킹](https://daeunworld.xyz/CDN/Problem_Solving/2024-07-02-Graph_Cycle/0.png)
 
 [https://www.acmicpc.net/problem/1325](https://www.acmicpc.net/problem/1325)
 
@@ -158,7 +158,7 @@ int main() {
 
 **하지만..! 만약 그래프에 cycle이 존재한다면?!** 
 
-![BOJ1325 효율적인 해킹](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Problem_Solving/2024-07-02-Graph_Cycle/1.jpg)
+![BOJ1325 효율적인 해킹](https://daeunworld.xyz/CDN/Problem_Solving/2024-07-02-Graph_Cycle/1.jpg)
 
 **계속 간선을 따라서 노드가 존재하므로 종료 조건에 도달하지 않고 무한 루프에 빠지게 됩니다!!!!!!!!!!** (으아으어악)
 

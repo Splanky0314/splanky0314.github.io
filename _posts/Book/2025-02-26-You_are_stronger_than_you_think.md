@@ -4,7 +4,7 @@ title: '[도서 추천📖] 당신은 생각보다 강하다'
 subheading: 
 author: Daeun
 categories: Book
-banner: https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-02-26-You_are_stronger_than_you_think/1.png
+banner: https://daeunworld.xyz/CDN/Book/2025-02-26-You_are_stronger_than_you_think/1.png
 tags: 전미경 당신은_생각보다_강하다 심리학 마음의기술 
 
 ---
@@ -12,7 +12,7 @@ tags: 전미경 당신은_생각보다_강하다 심리학 마음의기술
 
 ## 당신은 생각보다 강하다: 스스로를 괴롭히는 생각의 고리를 끊고 진짜 변화를 불러오는 마음의 기술
 
-![당신은 생각보다 강하다 전미경](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-02-26-You_are_stronger_than_you_think/1.png)
+![당신은 생각보다 강하다 전미경](https://daeunworld.xyz/CDN/Book/2025-02-26-You_are_stronger_than_you_think/1.png)
 
 
 앞부분의 글쓴이의 말을 읽고 이 책을 읽기로 결정했다.
@@ -94,29 +94,29 @@ Part 1. 스스로를 괴롭히는 생각의 고리를 끊는 법**
 
 제일 기억에 남는 페이지이다.
 
-![당신은 생각보다 강하다 전미경](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-02-26-You_are_stronger_than_you_think/%20%281%29.jpg)
+![당신은 생각보다 강하다 전미경](https://daeunworld.xyz/CDN/Book/2025-02-26-You_are_stronger_than_you_think/%20%281%29.jpg)
 
-![당신은 생각보다 강하다 전미경](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-02-26-You_are_stronger_than_you_think/%20%282%29.jpg)
+![당신은 생각보다 강하다 전미경](https://daeunworld.xyz/CDN/Book/2025-02-26-You_are_stronger_than_you_think/%20%282%29.jpg)
 
-![당신은 생각보다 강하다 전미경](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-02-26-You_are_stronger_than_you_think/%20%283%29.jpg)
+![당신은 생각보다 강하다 전미경](https://daeunworld.xyz/CDN/Book/2025-02-26-You_are_stronger_than_you_think/%20%283%29.jpg)
 
-![당신은 생각보다 강하다 전미경](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-02-26-You_are_stronger_than_you_think/%20%284%29.jpg)
+![당신은 생각보다 강하다 전미경](https://daeunworld.xyz/CDN/Book/2025-02-26-You_are_stronger_than_you_think/%20%284%29.jpg)
 
-![당신은 생각보다 강하다 전미경](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-02-26-You_are_stronger_than_you_think/%20%285%29.jpg)
+![당신은 생각보다 강하다 전미경](https://daeunworld.xyz/CDN/Book/2025-02-26-You_are_stronger_than_you_think/%20%285%29.jpg)
 
-![당신은 생각보다 강하다 전미경](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-02-26-You_are_stronger_than_you_think/%20%286%29.jpg)
+![당신은 생각보다 강하다 전미경](https://daeunworld.xyz/CDN/Book/2025-02-26-You_are_stronger_than_you_think/%20%286%29.jpg)
 
-![당신은 생각보다 강하다 전미경](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-02-26-You_are_stronger_than_you_think/%20%287%29.jpg)
+![당신은 생각보다 강하다 전미경](https://daeunworld.xyz/CDN/Book/2025-02-26-You_are_stronger_than_you_think/%20%287%29.jpg)
 
-![당신은 생각보다 강하다 전미경](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-02-26-You_are_stronger_than_you_think/%20%288%29.jpg)
+![당신은 생각보다 강하다 전미경](https://daeunworld.xyz/CDN/Book/2025-02-26-You_are_stronger_than_you_think/%20%288%29.jpg)
 
-![당신은 생각보다 강하다 전미경](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-02-26-You_are_stronger_than_you_think/%20%289%29.jpg)
+![당신은 생각보다 강하다 전미경](https://daeunworld.xyz/CDN/Book/2025-02-26-You_are_stronger_than_you_think/%20%289%29.jpg)
 
-![당신은 생각보다 강하다 전미경](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-02-26-You_are_stronger_than_you_think/%20%2810%29.jpg)
+![당신은 생각보다 강하다 전미경](https://daeunworld.xyz/CDN/Book/2025-02-26-You_are_stronger_than_you_think/%20%2810%29.jpg)
 
-![당신은 생각보다 강하다 전미경](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-02-26-You_are_stronger_than_you_think/%20%2811%29.jpg)
+![당신은 생각보다 강하다 전미경](https://daeunworld.xyz/CDN/Book/2025-02-26-You_are_stronger_than_you_think/%20%2811%29.jpg)
 
-![당신은 생각보다 강하다 전미경](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-02-26-You_are_stronger_than_you_think/%20%2812%29.jpg)
+![당신은 생각보다 강하다 전미경](https://daeunworld.xyz/CDN/Book/2025-02-26-You_are_stronger_than_you_think/%20%2812%29.jpg)
 
 ## 총평
 

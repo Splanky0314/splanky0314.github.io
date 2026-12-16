@@ -4,7 +4,7 @@ title: '[도서 추천📖] 생각의 배신'
 subheading: 
 author: Daeun
 categories: Book
-banner: https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-03-04-The_Betrayal_of_Ideas/1.png
+banner: https://daeunworld.xyz/CDN/Book/2025-03-04-The_Betrayal_of_Ideas/1.png
 tags: 배종빈 생각의_배신 심리학 뇌과학 생각아이디어
 
 ---
@@ -12,7 +12,7 @@ tags: 배종빈 생각의_배신 심리학 뇌과학 생각아이디어
 
 ## 생각의 배신: 머릿속 생각을 끄고 일상을 회복하는 뇌과학 처방전
 
-![생각의 배신 배종빈](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-03-04-The_Betrayal_of_Ideas/1.png)
+![생각의 배신 배종빈](https://daeunworld.xyz/CDN/Book/2025-03-04-The_Betrayal_of_Ideas/1.png)
 
 
 마포 소금나루 도서관에 다녀왔다. 눈에 띄어서 읽게 되었다.
@@ -113,17 +113,17 @@ tags: 배종빈 생각의_배신 심리학 뇌과학 생각아이디어
 
 ## 기억에 남는 부분들
 
-![생각의 배신 배종빈](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-03-04-The_Betrayal_of_Ideas/%20%281%29.jpg)
+![생각의 배신 배종빈](https://daeunworld.xyz/CDN/Book/2025-03-04-The_Betrayal_of_Ideas/%20%281%29.jpg)
 
-![생각의 배신 배종빈](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-03-04-The_Betrayal_of_Ideas/%20%282%29.jpg)
+![생각의 배신 배종빈](https://daeunworld.xyz/CDN/Book/2025-03-04-The_Betrayal_of_Ideas/%20%282%29.jpg)
 
-![생각의 배신 배종빈](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-03-04-The_Betrayal_of_Ideas/%20%283%29.jpg)
+![생각의 배신 배종빈](https://daeunworld.xyz/CDN/Book/2025-03-04-The_Betrayal_of_Ideas/%20%283%29.jpg)
 
-![생각의 배신 배종빈](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-03-04-The_Betrayal_of_Ideas/%20%284%29.jpg)
+![생각의 배신 배종빈](https://daeunworld.xyz/CDN/Book/2025-03-04-The_Betrayal_of_Ideas/%20%284%29.jpg)
 
-![생각의 배신 배종빈](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-03-04-The_Betrayal_of_Ideas/%20%285%29.jpg)
+![생각의 배신 배종빈](https://daeunworld.xyz/CDN/Book/2025-03-04-The_Betrayal_of_Ideas/%20%285%29.jpg)
 
-![생각의 배신 배종빈](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-03-04-The_Betrayal_of_Ideas/%20%286%29.jpg)
+![생각의 배신 배종빈](https://daeunworld.xyz/CDN/Book/2025-03-04-The_Betrayal_of_Ideas/%20%286%29.jpg)
 
 
 ## 총평

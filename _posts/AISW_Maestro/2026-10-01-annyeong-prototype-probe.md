@@ -6,9 +6,9 @@ author: Daeun
 categories: AISW_Maestro
 date: 2026-10-01 12:00:00 +0900
 description: "사람 기준음성의 ContentVec 임베딩을 평균한 프로토타입 하나로 앵무새의 '안녕' 모사를 판정하는 방법을 시험한 기록입니다. 단어 일치 AUC는 SSL+DTW와 같은 수준이었지만, 같은 조건의 FAR 5% 검출률은 15.3% 대 23.2%로 SSL+DTW가 더 높았습니다."
-banner: "https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/AISW_Maestro_background.png"
+banner: "https://daeunworld.xyz/CDN/AISW_Maestro/AISW_Maestro_background.png"
 image:
-  path: "https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-10-01-annyeong-prototype-probe/fig-far5-recall.png"
+  path: "https://daeunworld.xyz/CDN/AISW_Maestro/2026-10-01-annyeong-prototype-probe/fig-far5-recall.png"
   alt: "같은 기준음성과 같은 임계값 규칙에서 프로토타입과 SSL+DTW의 성공 검출률 비교"
 tags: AISW마에스트로 17기 2026년 서울센터 버디버드 다희혁 앵무새 mimic 프로토타입 ContentVec DTW cosine 임계값 FAR recall AUC
 ---
@@ -85,7 +85,7 @@ SSL+DTW는 기준음성과 앵무 클립을 프레임 단위로 시간 정렬하
 점수 >= τ 이면 성공
 ```
 
-![프로토타입과 SSL+DTW의 구조 비교](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-10-01-annyeong-prototype-probe/fig-method.png)
+![프로토타입과 SSL+DTW의 구조 비교](https://daeunworld.xyz/CDN/AISW_Maestro/2026-10-01-annyeong-prototype-probe/fig-method.png)
 
 - 학습: 없음, ContentVec 가중치 고정
 - 임계값 τ: 교정 fold에서 오답 FAR와 비발화 FAR가 각각 5% 이하인 값 중 검출률이 최대인 값, 평가 fold에 그대로 적용
@@ -154,7 +154,7 @@ SSL+DTW는 기준음성과 앵무 클립을 프레임 단위로 시간 정렬하
 - 단어 일치 AUC: 해당 단어의 모사 성공(mimic)과 다른 단어의 모사 성공(mimic)이 구분되는 정도
 - 발화 여부 AUC: 해당 단어의 모사 성공(mimic)과 비발화(non_speech)가 구분되는 정도
 
-![프로토타입 구성별 AUC](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-10-01-annyeong-prototype-probe/fig-variants.png)
+![프로토타입 구성별 AUC](https://daeunworld.xyz/CDN/AISW_Maestro/2026-10-01-annyeong-prototype-probe/fig-variants.png)
 
 
 | 구성   | 단어 일치 AUC | 모사 여부 AUC | 검출률   | 오답 FAR | 비발화 FAR |
@@ -194,9 +194,9 @@ SSL+DTW는 기준음성과 앵무 클립을 프레임 단위로 시간 정렬하
 
 이 실험의 교정 목표는 FAR 5%다. ROC 그림의 17.6%와 26.7%는 평가 점수에서 FAR 5% 지점을 직접 계산한 값이며, 교정 fold에서 임계값을 정한 검출률 비교 섹션의 수치와 계산 방식이 다르다. 실패 클립 중 50번째로 높은 점수를 기준으로 하면, 그 점수 이상을 받은 성공 클립은 SSL+DTW가 134개, 프로토타입이 71개다.
 
-![두 방법의 ROC 곡선](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-10-01-annyeong-prototype-probe/fig-roc.png)
+![두 방법의 ROC 곡선](https://daeunworld.xyz/CDN/AISW_Maestro/2026-10-01-annyeong-prototype-probe/fig-roc.png)
 
-![두 방법의 점수 분포](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-10-01-annyeong-prototype-probe/fig-score-dist.png)
+![두 방법의 점수 분포](https://daeunworld.xyz/CDN/AISW_Maestro/2026-10-01-annyeong-prototype-probe/fig-score-dist.png)
 
 
 
@@ -206,7 +206,7 @@ SSL+DTW는 기준음성과 앵무 클립을 프레임 단위로 시간 정렬하
 
 기준음성 조건 세 가지 모두에서 SSL+DTW의 검출률이 프로토타입보다 높다.
 
-![같은 조건의 성공 검출률](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-10-01-annyeong-prototype-probe/fig-far5-recall.png)
+![같은 조건의 성공 검출률](https://daeunworld.xyz/CDN/AISW_Maestro/2026-10-01-annyeong-prototype-probe/fig-far5-recall.png)
 
 
 | 구분    | 기준음성 조건          | 프로토타입 | SSL+DTW | 차이      | 차이의 95% 신뢰구간      |
@@ -223,9 +223,9 @@ SSL+DTW는 기준음성과 앵무 클립을 프레임 단위로 시간 정렬하
 
 아래 두 그림은 다른 계정 보호자와 외부 사람 조건의 판정 건수와 fold별 검출률이다. 평가 fold 6개 전부에서 SSL+DTW의 검출률이 프로토타입 이상이다.
 
-![판정 건수](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-10-01-annyeong-prototype-probe/fig-confusion.png)
+![판정 건수](https://daeunworld.xyz/CDN/AISW_Maestro/2026-10-01-annyeong-prototype-probe/fig-confusion.png)
 
-![fold별 성공 검출률](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-10-01-annyeong-prototype-probe/fig-fold-recall.png)
+![fold별 성공 검출률](https://daeunworld.xyz/CDN/AISW_Maestro/2026-10-01-annyeong-prototype-probe/fig-fold-recall.png)
 
 
 
@@ -269,7 +269,7 @@ DTW 시간은 1쌍당 1.5ms 이하라는 로컬 CPU 실측을 환산한 값이�
 
 단어 일치 AUC가 '안녕'과 같은 수준인 단어는 안녕하세요 1개다.
 
-![단어별 프로토타입 성능](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-10-01-annyeong-prototype-probe/fig-multiword.png)
+![단어별 프로토타입 성능](https://daeunworld.xyz/CDN/AISW_Maestro/2026-10-01-annyeong-prototype-probe/fig-multiword.png)
 
 
 | 단어    | 성공 클립 수 | 단어 일치 AUC | 95% 신뢰구간       | 사람 기준음성 클립의 단어 일치 AUC |

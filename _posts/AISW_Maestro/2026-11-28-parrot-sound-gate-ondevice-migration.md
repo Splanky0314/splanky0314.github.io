@@ -6,9 +6,9 @@ author: Daeun
 categories: AISW_Maestro
 date: 2026-11-28 00:00:00 +0900
 description: "앵무새 소리 판정이 진행되는 위치를 기존 서버 Lambda에서 온디바이스 앱으로 변경해 백엔드 역할과 비용을 줄이는 방안입니다. 기존 서버에서 사용하던 Perch 2.0 판정 모델의 임베딩 부분(45MB)만 앱에 포함해 판정 결과를 그대로 유지했고, 태블릿에서 10초 클립 385ms와 30분 연속 실행 시 발열 변화 없음을 확인했습니다."
-banner: "https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/AISW_Maestro_background.png"
+banner: "https://daeunworld.xyz/CDN/AISW_Maestro/AISW_Maestro_background.png"
 image:
-  path: "https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-11-28-parrot-sound-gate-ondevice-migration/ondevice-flow-current.png"
+  path: "https://daeunworld.xyz/CDN/AISW_Maestro/2026-11-28-parrot-sound-gate-ondevice-migration/ondevice-flow-current.png"
   alt: "현재 판정 흐름. 빨간 점선은 이 방안으로 없어지는 구성 요소"
 tags: AISW마에스트로 17기 2026년 서울센터 버디버드 다희혁 앵무새 parrot_sound_gate Perch 온디바이스 ONNX 백엔드 비용
 ---
@@ -27,7 +27,7 @@ tags: AISW마에스트로 17기 2026년 서울센터 버디버드 다희혁 앵�
 - 서버에서 parrot-sound-gate로 앵무새 소리인지 판정하고 결과를 저장
 - 아래 이미지에서 빨간 점선은 이 방안을 채택하면 없어지게 되는 단계임.
 
-![현재 판정 흐름. 빨간 점선은 이 방안으로 없어지는 구성 요소](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-11-28-parrot-sound-gate-ondevice-migration/ondevice-flow-current.png)
+![현재 판정 흐름. 빨간 점선은 이 방안으로 없어지는 구성 요소](https://daeunworld.xyz/CDN/AISW_Maestro/2026-11-28-parrot-sound-gate-ondevice-migration/ondevice-flow-current.png)
 
 
 
@@ -36,7 +36,7 @@ tags: AISW마에스트로 17기 2026년 서울센터 버디버드 다희혁 앵�
 - 온디바이스에서 parrot-sound-gate로 앵무새 소리 여부를 판정
 - 앵무새 소리로 판정된 클립과 결과만 서버로 전송
 
-![온디바이스 판정 흐름](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-11-28-parrot-sound-gate-ondevice-migration/ondevice-flow-proposed.png)
+![온디바이스 판정 흐름](https://daeunworld.xyz/CDN/AISW_Maestro/2026-11-28-parrot-sound-gate-ondevice-migration/ondevice-flow-proposed.png)
 
 
 

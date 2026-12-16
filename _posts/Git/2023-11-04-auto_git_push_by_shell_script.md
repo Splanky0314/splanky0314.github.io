@@ -106,17 +106,17 @@ exit 0
 
 노랗게 밑줄 친 부분이 커밋의 이름입니다. 
 
-![Git  Push Automation by Shell Script](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Git/2023-11-04-auto_git_push_by_shell_script/1.jpg)
+![Git  Push Automation by Shell Script](https://daeunworld.xyz/CDN/Git/2023-11-04-auto_git_push_by_shell_script/1.jpg)
 
 
 실행이 완료되고, 프로젝트 폴더를 보시면 push.log 파일이 있는 것을 확인하실 수 있습니다. 이 파일은 gitignore에 추가해 주세요.
 
-![Git  Push Automation by Shell Script](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Git/2023-11-04-auto_git_push_by_shell_script/2.jpg)
+![Git  Push Automation by Shell Script](https://daeunworld.xyz/CDN/Git/2023-11-04-auto_git_push_by_shell_script/2.jpg)
 
 
 Github에서도 푸쉬가 잘 이루어진 것을 확인할 수 있습니다.
 
-![Git  Push Automation by Shell Script](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Git/2023-11-04-auto_git_push_by_shell_script/3.jpg)
+![Git  Push Automation by Shell Script](https://daeunworld.xyz/CDN/Git/2023-11-04-auto_git_push_by_shell_script/3.jpg)
 
 ## 마무리
 

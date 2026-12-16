@@ -6,7 +6,7 @@ author: Daeun
 categories: AISW_Maestro
 date: 2026-09-12 00:00:00 +0900
 description: "대형조를 포함한 18,175개 클립으로 학습한 앵무새 소리 게이트 LR v2.0.0의 모델 채택 근거와 임계값 정책을 정리한다. 반복 nested 교차검증에서 확인한 앵무새 recall 91.282%, 사람 음성 FAR 0.920%의 개발 평가 결과와 대형조 성능 한계를 설명한다."
-banner: "https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/AISW_Maestro_background.png"
+banner: "https://daeunworld.xyz/CDN/AISW_Maestro/AISW_Maestro_background.png"
 tags: AISW마에스트로 버디버드 앵무새 parrot_sound_gate Perch_2.0 Logistic_Regression 교차검증 OOF recall FAR
 ---
 
@@ -67,7 +67,7 @@ v1.0.0은 작은 초기 데이터셋으로 학습하고, 사람 음성 전체 FA
 
 ## 3. 데이터 구성
 
-![전체 데이터의 유형별 구성](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-09-12-parrot-sound-gate-v2-lr-development-evaluation/dataset-composition.png)
+![전체 데이터의 유형별 구성](https://daeunworld.xyz/CDN/AISW_Maestro/2026-09-12-parrot-sound-gate-v2-lr-development-evaluation/dataset-composition.png)
 
 *서로 겹치지 않는 다섯 유형으로 구성한 전체 18,175개. 사람 reference는 서비스 보호자와 비서비스 기준음성을 포함한다.*
 
@@ -166,7 +166,7 @@ v1.0.0은 작은 초기 데이터셋으로 학습하고, 사람 음성 전체 FA
 
 ### 5.2 평균 지표
 
-![LR v2.0.0 평균 성능과 관찰 범위](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-09-12-parrot-sound-gate-v2-lr-development-evaluation/mean-metrics-v2.png)
+![LR v2.0.0 평균 성능과 관찰 범위](https://daeunworld.xyz/CDN/AISW_Maestro/2026-09-12-parrot-sound-gate-v2-lr-development-evaluation/mean-metrics-v2.png)
 
 > *점은 평균, 가로 선은 세 번의 평가에서 나온 최저~최고 값이다.*
 
@@ -209,7 +209,7 @@ v1.0.0은 작은 초기 데이터셋으로 학습하고, 사람 음성 전체 FA
 
 ### 5.4 혼동 행렬
 
-![LR v2.0.0 혼동 행렬](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-09-12-parrot-sound-gate-v2-lr-development-evaluation/confusion-v2-dev.png)
+![LR v2.0.0 혼동 행렬](https://daeunworld.xyz/CDN/AISW_Maestro/2026-09-12-parrot-sound-gate-v2-lr-development-evaluation/confusion-v2-dev.png)
 
 *Seed 0의 외부 5-fold 예측 합산. 왼쪽은 실제 개수, 오른쪽은 실제 라벨별 비율이다. 비앵무새 143개가 잘못 통과했고 앵무새 594개가 누락됐다.*
 
@@ -235,7 +235,7 @@ Seed별 상세 개수는 [부록](#부록-seed별-혼동-행렬)에서 확인한
 
 ### 5.6 점수 분포
 
-![전체 데이터의 유형별 점수 분포](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-09-12-parrot-sound-gate-v2-lr-development-evaluation/score-distribution-v2.png)
+![전체 데이터의 유형별 점수 분포](https://daeunworld.xyz/CDN/AISW_Maestro/2026-09-12-parrot-sound-gate-v2-lr-development-evaluation/score-distribution-v2.png)
 
 > *Seed 0의 외부 5-fold 점수를 합산한 분포. 점선은 fold별 임계값 τ=0.667~0.777이며, 각 클립은 해당 fold의 임계값 이상이면 통과한다.*
 

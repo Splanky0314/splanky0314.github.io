@@ -6,9 +6,9 @@ author: Daeun
 categories: AISW_Maestro
 date: 2026-11-30 00:00:00 +0900
 description: "2026년 한국음향학회 추계학술발표대회(ASK 2026)에서 앵무새의 단어 모사 성공 판정 파이프라인을 포스터로 발표하고 우수발표상을 수상했습니다."
-banner: "https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/AISW_Maestro_background.png"
+banner: "https://daeunworld.xyz/CDN/AISW_Maestro/AISW_Maestro_background.png"
 image:
-  path: "https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-11-30-ask2026-presentation/award-ceremony.jpg"
+  path: "https://daeunworld.xyz/CDN/AISW_Maestro/2026-11-30-ask2026-presentation/award-ceremony.jpg"
   alt: "ASK 2026 우수발표상 시상 장면"
 tags: AISW마에스트로 17기 2026년 서울센터 버디버드 다희혁 앵무새 한국음향학회 ASK 학회 포스터발표 우수발표상 Perch ContentVec
 ---
@@ -21,11 +21,11 @@ tags: AISW마에스트로 17기 2026년 서울센터 버디버드 다희혁 앵�
 
 
 
-![ASK 2026 홍보 포스터](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-11-30-ask2026-presentation/ask2026-poster.jpg)
+![ASK 2026 홍보 포스터](https://daeunworld.xyz/CDN/AISW_Maestro/2026-11-30-ask2026-presentation/ask2026-poster.jpg)
 
-![우수발표상 상장](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-11-30-ask2026-presentation/award-certificate.png)
+![우수발표상 상장](https://daeunworld.xyz/CDN/AISW_Maestro/2026-11-30-ask2026-presentation/award-certificate.png)
 
-![학회 현수막 앞에서 상장을 들고 찍은 기념사진](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-11-30-ask2026-presentation/award-photo.jpeg)
+![학회 현수막 앞에서 상장을 들고 찍은 기념사진](https://daeunworld.xyz/CDN/AISW_Maestro/2026-11-30-ask2026-presentation/award-photo.jpeg)
 
 ## 학회 정보
 
@@ -44,9 +44,9 @@ tags: AISW마에스트로 17기 2026년 서울센터 버디버드 다희혁 앵�
 
 ## 느낀점을 이야기해보자면,
 
-![폐회식 및 우수발표상 시상 기념사진](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-11-30-ask2026-presentation/closing-group-photo.jpg)
+![폐회식 및 우수발표상 시상 기념사진](https://daeunworld.xyz/CDN/AISW_Maestro/2026-11-30-ask2026-presentation/closing-group-photo.jpg)
 
-![논문 첫 페이지](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-11-30-ask2026-presentation/paper-first-page.jpeg)
+![논문 첫 페이지](https://daeunworld.xyz/CDN/AISW_Maestro/2026-11-30-ask2026-presentation/paper-first-page.jpeg)
 
 (자세한 내용은 [GitHub](https://github.com/ASM-joynnovate/parrot-mimicry/tree/main/docs/ASK2026)에서 확인할 수 있습니다.)
 
@@ -56,7 +56,7 @@ AI·SW마에스트로 17기에서 개발하고 운영 중인 **버디버드: 앵
 
 
 
-![파이프라인 그림](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-11-30-ask2026-presentation/pipeline.png)
+![파이프라인 그림](https://daeunworld.xyz/CDN/AISW_Maestro/2026-11-30-ask2026-presentation/pipeline.png)
 
 
 
@@ -104,27 +104,27 @@ AI·SW마에스트로 17기에서 개발하고 운영 중인 **버디버드: 앵
 
 
 
-![인쇄한 포스터를 들고 출발하는 모습](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-11-30-ask2026-presentation/departure-with-poster.jpeg)
+![인쇄한 포스터를 들고 출발하는 모습](https://daeunworld.xyz/CDN/AISW_Maestro/2026-11-30-ask2026-presentation/departure-with-poster.jpeg)
 
-![버스 터미널](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-11-30-ask2026-presentation/bus-terminal.jpeg)
+![버스 터미널](https://daeunworld.xyz/CDN/AISW_Maestro/2026-11-30-ask2026-presentation/bus-terminal.jpeg)
 
-![부산으로 가는 버스 안](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-11-30-ask2026-presentation/night-bus.jpeg)
-
-
-
-![포스터 앞에서 찍은 사진](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-11-30-ask2026-presentation/poster-with-presenter.jpeg)
+![부산으로 가는 버스 안](https://daeunworld.xyz/CDN/AISW_Maestro/2026-11-30-ask2026-presentation/night-bus.jpeg)
 
 
 
-![우수발표상 시상 장면](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-11-30-ask2026-presentation/award-ceremony.jpg)
+![포스터 앞에서 찍은 사진](https://daeunworld.xyz/CDN/AISW_Maestro/2026-11-30-ask2026-presentation/poster-with-presenter.jpeg)
+
+
+
+![우수발표상 시상 장면](https://daeunworld.xyz/CDN/AISW_Maestro/2026-11-30-ask2026-presentation/award-ceremony.jpg)
 
 
 
 &nbsp;
 
-![식사](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-11-30-ask2026-presentation/meal.jpeg)
+![식사](https://daeunworld.xyz/CDN/AISW_Maestro/2026-11-30-ask2026-presentation/meal.jpeg)
 
-![돌아가는 기차 승강장](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-11-30-ask2026-presentation/return-train-platform.jpeg)
+![돌아가는 기차 승강장](https://daeunworld.xyz/CDN/AISW_Maestro/2026-11-30-ask2026-presentation/return-train-platform.jpeg)
 
 
 

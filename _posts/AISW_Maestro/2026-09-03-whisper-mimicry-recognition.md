@@ -6,7 +6,7 @@ author: Daeun
 categories: AISW_Maestro
 date: 2026-09-03 00:00:00 +0900
 description: "IIPLAB 피드백 이후 Whisper 6종으로 BuddyBird 앵무새 단어 모사 데이터를 전사해 크기 그룹별 인식률, 자모 CER 완화 판정, 환각 양상, 실제 모사 판정 적용 가능성을 정리한 실험 기록입니다."
-banner: "https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/AISW_Maestro_background.png"
+banner: "https://daeunworld.xyz/CDN/AISW_Maestro/AISW_Maestro_background.png"
 tags: AISW마에스트로 17기 2026년 서울센터 버디버드 다희혁 앵무새 Whisper STT 단어_모사 모사_성공_판정 음성인식 환각 소형조 중형조 대형조 SSL_DTW
 ---
 아래 포스트에 이은 내용입니다!

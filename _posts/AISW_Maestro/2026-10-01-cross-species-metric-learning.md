@@ -6,7 +6,7 @@ author: Daeun
 categories: AISW_Maestro
 date: 2026-10-01 00:00:00 +0900
 description: "보호자 기준음성(사람)과 앵무 발화가 같은 단어인지 판정하도록, 인코더는 고정하고 projection만 순위 학습으로 학습한 기록입니다. 9/28 라벨 기준 단어 일치 AUC는 무학습 Perch 0.757에서 0.898로 올랐지만, 판정 불가를 포함한 검출률 41%, 안녕 단어의 높은 FAR, 새 단어 일반화 실패가 남았습니다."
-banner: "https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/AISW_Maestro_background.png"
+banner: "https://daeunworld.xyz/CDN/AISW_Maestro/AISW_Maestro_background.png"
 image:
   path: "https://raw.githubusercontent.com/Splanky0314/CDN/main/AISW_Maestro/2026-10-01-cross-species-metric-learning/fig-pipeline.png"
   alt: "방법 구조"

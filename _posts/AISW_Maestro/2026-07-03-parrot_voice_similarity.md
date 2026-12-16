@@ -5,7 +5,7 @@ title: '[버디버드] 앵무새의 단어 발음 성공 여부 판별 모델 �
 subheading: 
 author: Daeun
 categories: AISW_Maestro
-banner: https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/AISW_Maestro_background.png
+banner: https://daeunworld.xyz/CDN/AISW_Maestro/AISW_Maestro_background.png
 tags: AISW마에스트로 17기 2026년 서울센터 버디버드 다희혁
 ---
 

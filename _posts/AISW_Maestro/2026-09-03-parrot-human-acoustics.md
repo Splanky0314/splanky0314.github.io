@@ -6,9 +6,9 @@ author: Daeun
 categories: AISW_Maestro
 date: 2026-09-03 00:00:00 +0900
 description: "IIPLAB 피드백을 바탕으로 BuddyBird의 사람 word 음성과 소·중·대형조 앵무새 단어 모사 시도의 F0, 포먼트, 스펙트럼 특징을 비교하고, 대형조 발성이 사람 음성과 가까워지는 조건과 한계를 정리한 분석 기록입니다."
-banner: "https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/AISW_Maestro_background.png"
+banner: "https://daeunworld.xyz/CDN/AISW_Maestro/AISW_Maestro_background.png"
 image:
-  path: "https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-09-03-parrot-human-acoustics/species.png"
+  path: "https://daeunworld.xyz/CDN/AISW_Maestro/2026-09-03-parrot-human-acoustics/species.png"
   alt: "서비스 이용자 앵무새 종 분포 통계"
 tags: AISW마에스트로 17기 2026년 서울센터 버디버드 다희혁 앵무새 음향학 F0 포먼트 스펙트럼 Whisper 단어_모사 모사_성공_판정 소형조 중형조 대형조
 ---
@@ -239,5 +239,5 @@ tags: AISW마에스트로 17기 2026년 서울센터 버디버드 다희혁 앵�
 
 (통계자료 - 26-09-03 기준)
 
-![서비스 이용자 앵무새 종 분포 통계](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-09-03-parrot-human-acoustics/species.png)
+![서비스 이용자 앵무새 종 분포 통계](https://daeunworld.xyz/CDN/AISW_Maestro/2026-09-03-parrot-human-acoustics/species.png)
 

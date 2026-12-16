@@ -4,7 +4,7 @@ title: '[도서 기록📖] 선생님도 선생님이 처음이라'
 subheading: 
 author: Daeun
 categories: Book
-banner: https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-08-06-First_Experience_as_a_Teacher/%20%285%29.jpg
+banner: https://daeunworld.xyz/CDN/Book/2025-08-06-First_Experience_as_a_Teacher/%20%285%29.jpg
 tags: 교육학 초등교사 윤희상 에세이 수필 
 
 ---
@@ -13,7 +13,7 @@ tags: 교육학 초등교사 윤희상 에세이 수필
 
 교육학 코너를 둘러보다가 나를 끌어당기는 제목을 보았다.
 
-![선생님도 선생님이 처음이라 윤희상](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-08-06-First_Experience_as_a_Teacher/%20%285%29.jpg)
+![선생님도 선생님이 처음이라 윤희상](https://daeunworld.xyz/CDN/Book/2025-08-06-First_Experience_as_a_Teacher/%20%285%29.jpg)
 
 초임 초등교사인 저자가 3년간 아이들과 함께하며 겪은 이야기를 담은 에세이이다. 
 
@@ -35,7 +35,7 @@ tags: 교육학 초등교사 윤희상 에세이 수필
 
 ## 기억에 남는 부분들
 
-![선생님도 선생님이 처음이라 윤희상](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-08-06-First_Experience_as_a_Teacher/%20%281%29.jpg)
+![선생님도 선생님이 처음이라 윤희상](https://daeunworld.xyz/CDN/Book/2025-08-06-First_Experience_as_a_Teacher/%20%281%29.jpg)
 
 읽고 진짜 소름 돋았던 대목이다. 내가 교육 일 할 때, 항상 딱 저 어투로 속으로 말한다. 
  
@@ -45,14 +45,14 @@ tags: 교육학 초등교사 윤희상 에세이 수필
 
 나랑 어투가 너무 비슷해서 소름 돋았다. 교육 분야 특징인건가...?
 
-![선생님도 선생님이 처음이라 윤희상](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-08-06-First_Experience_as_a_Teacher/%20%282%29.jpg)
+![선생님도 선생님이 처음이라 윤희상](https://daeunworld.xyz/CDN/Book/2025-08-06-First_Experience_as_a_Teacher/%20%282%29.jpg)
 
 이 부분을 읽으면서 나도 모르게 미소가 지어졌다. 
 
-![선생님도 선생님이 처음이라 윤희상](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-08-06-First_Experience_as_a_Teacher/%20%283%29.jpg)
+![선생님도 선생님이 처음이라 윤희상](https://daeunworld.xyz/CDN/Book/2025-08-06-First_Experience_as_a_Teacher/%20%283%29.jpg)
 
 
-![선생님도 선생님이 처음이라 윤희상](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-08-06-First_Experience_as_a_Teacher/%20%284%29.jpg)
+![선생님도 선생님이 처음이라 윤희상](https://daeunworld.xyz/CDN/Book/2025-08-06-First_Experience_as_a_Teacher/%20%284%29.jpg)
 
 깊게 고민해 볼만한 주제이다.
 

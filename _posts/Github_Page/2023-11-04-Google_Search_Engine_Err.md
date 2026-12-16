@@ -10,7 +10,7 @@ tags: Google Adsense GSC 구글 서치 엔진 Google Search Engine
 
 ## 오랜만에 Google Adsense에 들어갔더니...?
 
-![Google Adsense 승인 안됨](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Github_Page/2023-11-04-Google_Search_Engine_Err/Ad1.jpg)
+![Google Adsense 승인 안됨](https://daeunworld.xyz/CDN/Github_Page/2023-11-04-Google_Search_Engine_Err/Ad1.jpg)
 
 처참한 수익...ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ
 
@@ -24,7 +24,7 @@ ads.txt 등록한거 아예 삭제하고 재등록 해놨어요. 제발 승인�
 
 ## Google Search Console. 너는 왜 sitemap 갱신이 안되고 있는거냐
 
-![Google Adsense 승인 안됨](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Github_Page/2023-11-04-Google_Search_Engine_Err/GSC1.png)
+![Google Adsense 승인 안됨](https://daeunworld.xyz/CDN/Github_Page/2023-11-04-Google_Search_Engine_Err/GSC1.png)
 
 아니 2023년 2월에서 사이트맵 친구가 멈춰있군요.
 
@@ -32,9 +32,9 @@ ads.txt 등록한거 아예 삭제하고 재등록 해놨어요. 제발 승인�
 
 ### 해결 방법: 기존 sitemap 삭제하고 다시 등록하기
 
-![Google Adsense 승인 안됨](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Github_Page/2023-11-04-Google_Search_Engine_Err/GSC2.png)
+![Google Adsense 승인 안됨](https://daeunworld.xyz/CDN/Github_Page/2023-11-04-Google_Search_Engine_Err/GSC2.png)
 
-![Google Adsense 승인 안됨](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Github_Page/2023-11-04-Google_Search_Engine_Err/SEO3.jpg)
+![Google Adsense 승인 안됨](https://daeunworld.xyz/CDN/Github_Page/2023-11-04-Google_Search_Engine_Err/SEO3.jpg)
 
 바로 돌아왔습니다.
 

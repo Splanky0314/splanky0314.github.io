@@ -6,9 +6,9 @@ author: Daeun
 categories: AISW_Maestro
 date: 2026-10-13 00:00:00 +0900
 description: "앵무새가 보호자의 단어를 따라 했는지 판정하는 SSL DTW 방법론의 운영 임계값을 정한 기록입니다. 백분위 T-norm 점수에 공통 임계값 0.9915를 적용하기로 했고, 신규 계정 40개에서 안녕 recall 30.0%를 확인했습니다."
-banner: "https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/AISW_Maestro_background.png"
+banner: "https://daeunworld.xyz/CDN/AISW_Maestro/AISW_Maestro_background.png"
 image:
-  path: "https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-10-13-ssl-dtw-phase3-threshold-calibration/B2_far_boxplot.png"
+  path: "https://daeunworld.xyz/CDN/AISW_Maestro/2026-10-13-ssl-dtw-phase3-threshold-calibration/B2_far_boxplot.png"
   alt: "목표 FAR과 척도별 held-out 계정별 FAR 분포"
 tags: AISW마에스트로 17기 2026년 서울센터 버디버드 다희혁 앵무새 mimic non_speech SSL DTW ContentVec 임계값 T-norm FAR recall
 ---
@@ -107,7 +107,7 @@ Phase 2에서 확정한 `혼합 정책`에 따라, 질의 계정의 보호자가
 계정 평균 FAR을 목표 FAR에 맞춰도 held-out 계정별 FAR은 목표 위아래로 넓게 분포한다.
 중앙값은 목표의 절반 이하이고, p75는 목표의 약 1.6~1.7배, 최대는 4배를 넘는다.
 
-![목표 FAR과 척도별 held-out 계정별 FAR 분포](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-10-13-ssl-dtw-phase3-threshold-calibration/B2_far_boxplot.png)
+![목표 FAR과 척도별 held-out 계정별 FAR 분포](https://daeunworld.xyz/CDN/AISW_Maestro/2026-10-13-ssl-dtw-phase3-threshold-calibration/B2_far_boxplot.png)
 
 그림 1. 목표 FAR 6개 × 척도 2개의 held-out 계정별 non_speech FAR 분포. 공통 단위, non_speech 20건 이상 계정, 반복 10회. 점선은 목표 FAR, 빨간 파선은 상한 5%다.
 
@@ -174,7 +174,7 @@ Phase 2에서 확정한 `혼합 정책`에 따라, 질의 계정의 보호자가
 
 
 
-![목표 FAR 2%의 척도 × 단위 4조합 단어 혼동행렬, dev held-out](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-10-13-ssl-dtw-phase3-threshold-calibration/B11_word_2pct_dev.png)
+![목표 FAR 2%의 척도 × 단위 4조합 단어 혼동행렬, dev held-out](https://daeunworld.xyz/CDN/AISW_Maestro/2026-10-13-ssl-dtw-phase3-threshold-calibration/B11_word_2pct_dev.png)
 
 그림 2. 목표 FAR 2%의 조합 4개 단어 혼동행렬. dev held-out, 반복 0, 세트 seed 1개. 행은 질의 종류(positive, 다른 단어 mimic, non_speech), 열은 판정, 셀은 건수와 행 비율이다. 
 
@@ -225,7 +225,7 @@ dev 전체로 산정한 임계값 0.9915를 dev에 없던 신규 계정 40개(te
 
 모든 값은 세트 seed 10개 평균이다. 대괄호는 계정 단위 부트스트랩 95% 신뢰구간이다. 사랑해와 까꿍은 test positive가 14건, 12건이라 참고값이다.
 
-![백분위 T-norm, 공통, 2%의 단어별 혼동행렬, test](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-10-13-ssl-dtw-phase3-threshold-calibration/B12_adopted_word_confusion_test.png)
+![백분위 T-norm, 공통, 2%의 단어별 혼동행렬, test](https://daeunworld.xyz/CDN/AISW_Maestro/2026-10-13-ssl-dtw-phase3-threshold-calibration/B12_adopted_word_confusion_test.png)
 
 그림 3. 최종 결정 정책의 test 단어별 혼동행렬. 행은 질의 종류(positive, 다른 단어 mimic, non_speech), 열은 판정, 셀은 행 비율과 건수다. 건수는 세트 seed 10개의 평균이라 소수가 나올 수 있다. positive 행의 성공 칸이 recall, 나머지 두 행의 성공 칸이 오통과율이다.
 
@@ -248,7 +248,7 @@ dev 전체로 산정한 임계값 0.9915를 dev에 없던 신규 계정 40개(te
 
 **계정 간 편차가 크다.**
 
-![백분위 T-norm, 공통, 2%의 test 계정별 안녕 recall](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-10-13-ssl-dtw-phase3-threshold-calibration/B13_adopted_account_recall_test.png)
+![백분위 T-norm, 공통, 2%의 test 계정별 안녕 recall](https://daeunworld.xyz/CDN/AISW_Maestro/2026-10-13-ssl-dtw-phase3-threshold-calibration/B13_adopted_account_recall_test.png)
 
 그림 4. 최종 결정 정책의 test 계정별 안녕 recall. 계정명은 recall이 높은 순으로 계정 A~S로 익명화했다. 괄호의 mimic은 그 계정의 안녕 positive 건수, own은 그 계정 보호자가 녹음한 안녕 기준음성 수다. 점선은 전체 안녕 recall 30.0%다.
 

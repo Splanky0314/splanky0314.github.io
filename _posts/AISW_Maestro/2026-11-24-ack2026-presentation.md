@@ -6,9 +6,9 @@ author: Daeun
 categories: AISW_Maestro
 date: 2026-11-24 00:00:00 +0900
 description: "2026년 한국정보처리학회 추계학술발표대회(ACK 2026)에서 앵무새 소리 판별 모델 연구를 주제로, 한국전자통신연구원(ETRI) 원장상을 수상했습니다."
-banner: "https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/AISW_Maestro_background.png"
+banner: "https://daeunworld.xyz/CDN/AISW_Maestro/AISW_Maestro_background.png"
 image:
-  path: "https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-11-24-ack2026-presentation/award-ceremony.jpg"
+  path: "https://daeunworld.xyz/CDN/AISW_Maestro/2026-11-24-ack2026-presentation/award-ceremony.jpg"
   alt: "ACK 2026 개회식 시상 장면"
 tags: AISW마에스트로 17기 2026년 서울센터 버디버드 다희혁 앵무새 한국정보처리학회 ACK 학회 구두발표 ETRI원장상 Perch
 ---
@@ -21,9 +21,9 @@ tags: AISW마에스트로 17기 2026년 서울센터 버디버드 다희혁 앵�
 
 
 
-![ACK 2026 홍보 포스터](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-11-24-ack2026-presentation/ack2026-poster.jpg)
+![ACK 2026 홍보 포스터](https://daeunworld.xyz/CDN/AISW_Maestro/2026-11-24-ack2026-presentation/ack2026-poster.jpg)
 
-![팀원들과 상장을 들고 찍은 기념사진](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-11-24-ack2026-presentation/award-team-photo.jpeg)
+![팀원들과 상장을 들고 찍은 기념사진](https://daeunworld.xyz/CDN/AISW_Maestro/2026-11-24-ack2026-presentation/award-team-photo.jpeg)
 
 
 
@@ -42,14 +42,14 @@ tags: AISW마에스트로 17기 2026년 서울센터 버디버드 다희혁 앵�
 
 ## 느낀점을 이야기해보자면,
 
-![논문 첫 페이지](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-11-24-ack2026-presentation/paper-first-page.jpeg)
+![논문 첫 페이지](https://daeunworld.xyz/CDN/AISW_Maestro/2026-11-24-ack2026-presentation/paper-first-page.jpeg)
 
 (논문과 발표 자료는 [GitHub](https://github.com/ASM-joynnovate/parrot-mimicry/tree/main/docs/ACK2026)에서 확인할 수 있습니다.)
 
 AI·SW마에스트로 17기에서 개발하고 운영 중인 **버디버드: 앵무새 말 가르치기 앱**의 구성 기술인 `앵무새 소리 판별 모델`에 대해 발표했다.
 
   
-![개회식 시상 장면](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-11-24-ack2026-presentation/award-ceremony.jpg)
+![개회식 시상 장면](https://daeunworld.xyz/CDN/AISW_Maestro/2026-11-24-ack2026-presentation/award-ceremony.jpg)
 
 
 
@@ -57,7 +57,7 @@ AI·SW마에스트로 17기에서 개발하고 운영 중인 **버디버드: 앵
 
 
 
-![T2-5 세션 발표 장면](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-11-24-ack2026-presentation/presentation-session.jpg)
+![T2-5 세션 발표 장면](https://daeunworld.xyz/CDN/AISW_Maestro/2026-11-24-ack2026-presentation/presentation-session.jpg)
 
 
 
@@ -73,7 +73,7 @@ AI·SW마에스트로 17기에서 개발하고 운영 중인 **버디버드: 앵
 
 
 
-![개회식 및 정기총회 현장](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-11-24-ack2026-presentation/opening-ceremony.jpeg)
+![개회식 및 정기총회 현장](https://daeunworld.xyz/CDN/AISW_Maestro/2026-11-24-ack2026-presentation/opening-ceremony.jpeg)
 
 ## 감사의 글
 

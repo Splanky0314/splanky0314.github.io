@@ -4,20 +4,20 @@ title: '[도서 추천📖] 말의 진심: 언어의 마음을 알려주는 40�
 subheading: 
 author: Daeun
 categories: Book
-banner: https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-02-24-Sincerity_of_words/1.jpg
+banner: https://daeunworld.xyz/CDN/Book/2025-02-24-Sincerity_of_words/1.jpg
 tags: 최정우 말의진심 심리학 명언 마음의온도
 
 ---
 
 ## 말의 진심 - 언어의 마음을 알려주는 40가지 심리학
 
-![말의 진심 최정우](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-02-24-Sincerity_of_words/1.jpg)
+![말의 진심 최정우](https://daeunworld.xyz/CDN/Book/2025-02-24-Sincerity_of_words/1.jpg)
 
 이 책의 특징은 **명언**이 자주 등장한다는 점이다.
  
 저자는 인간 심리에 대한 예시와 상황, 개념을 먼저 설명한다. 그리고 앞서 설명한 내용을 함축적으로 나타내는 명언을 보여준다. 
 
-![말의 진심 최정우](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-02-24-Sincerity_of_words/%20%282%29.jpg)
+![말의 진심 최정우](https://daeunworld.xyz/CDN/Book/2025-02-24-Sincerity_of_words/%20%282%29.jpg)
 
 명언을 읽으면, 그 문구와 관련된 나의 경험이 머릿속에 떠오른다. 책의 내용으로 그 명언을 한 번 이해하고, 내 생각과 경험을 바탕으로 명언을 두 번 이해해보게 된다. 
 
@@ -87,19 +87,19 @@ tags: 최정우 말의진심 심리학 명언 마음의온도
 
 ## 기억에 남는 부분들
 
-![말의 진심 최정우](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-02-24-Sincerity_of_words/%20%281%29.jpg)
+![말의 진심 최정우](https://daeunworld.xyz/CDN/Book/2025-02-24-Sincerity_of_words/%20%281%29.jpg)
 
 > 타인과 자신을 비교하지 말고, 과거의 나와 지금의 나를 비교해라
 
 수도 없이 들어본 이야기다. 책에서는 예시를 들면서 이 말을 독자에게 납득시킨다.
 
-![말의 진심 최정우](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-02-24-Sincerity_of_words/%20%282%29.jpg)
+![말의 진심 최정우](https://daeunworld.xyz/CDN/Book/2025-02-24-Sincerity_of_words/%20%282%29.jpg)
 
-![말의 진심 최정우](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-02-24-Sincerity_of_words/%20%283%29.jpg)
+![말의 진심 최정우](https://daeunworld.xyz/CDN/Book/2025-02-24-Sincerity_of_words/%20%283%29.jpg)
 
-![말의 진심 최정우](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-02-24-Sincerity_of_words/%20%284%29.jpg)
+![말의 진심 최정우](https://daeunworld.xyz/CDN/Book/2025-02-24-Sincerity_of_words/%20%284%29.jpg)
 
-![말의 진심 최정우](https://cdn.jsdelivr.net/gh/splanky0314/CDN/Book/2025-02-24-Sincerity_of_words/%20%285%29.jpg)
+![말의 진심 최정우](https://daeunworld.xyz/CDN/Book/2025-02-24-Sincerity_of_words/%20%285%29.jpg)
 
 ## 총평
 

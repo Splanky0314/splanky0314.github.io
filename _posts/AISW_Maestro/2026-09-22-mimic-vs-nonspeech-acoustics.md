@@ -6,9 +6,9 @@ author: Daeun
 categories: AISW_Maestro
 date: 2026-09-22 00:00:00 +0900
 description: "앵무새의 단어 모사(mimic)와 비발화(non_speech) 클립을 해석 가능한 음향 특징 34개로 비교하고, 계정 내 비교와 매칭으로 교란을 통제한 탐구 기록입니다. 단일 특징으로는 판별이 어렵고 차이가 미세 단서에 분산되어 있음을 확인했습니다."
-banner: "https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/AISW_Maestro_background.png"
+banner: "https://daeunworld.xyz/CDN/AISW_Maestro/AISW_Maestro_background.png"
 image:
-  path: "https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-09-22-mimic-vs-nonspeech-acoustics/pca_umap_class_vs_account.png"
+  path: "https://daeunworld.xyz/CDN/AISW_Maestro/2026-09-22-mimic-vs-nonspeech-acoustics/pca_umap_class_vs_account.png"
   alt: "PCA와 UMAP. 왼쪽은 클래스 색으로 산재하고, 오른쪽은 계정 색으로 군집이 뚜렷하다"
 tags: AISW마에스트로 17기 2026년 서울센터 버디버드 다희혁 앵무새 음향학 mimic non_speech HNR 포먼트 Perch 단어_모사 교란_통제
 ---
@@ -88,7 +88,7 @@ tags: AISW마에스트로 17기 2026년 서울센터 버디버드 다희혁 앵�
 군집은 계정 기준으로 형성된다(그림 오른쪽).
 클래스 기준으로는 군집이 형성되지 않는다(그림 왼쪽).
 
-![PCA와 UMAP. 왼쪽은 클래스 색으로 산재하고, 오른쪽은 계정 색으로 군집이 뚜렷하다](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-09-22-mimic-vs-nonspeech-acoustics/pca_umap_class_vs_account.png)
+![PCA와 UMAP. 왼쪽은 클래스 색으로 산재하고, 오른쪽은 계정 색으로 군집이 뚜렷하다](https://daeunworld.xyz/CDN/AISW_Maestro/2026-09-22-mimic-vs-nonspeech-acoustics/pca_umap_class_vs_account.png)
 
 ## 4. 결과
 
@@ -114,7 +114,7 @@ rolloff와 centroid는 녹음 조건과 상관된 신호였다. 길이와 음량
 
 상위 특징의 분포를 보면 중앙값 차이는 있지만 분포 대부분이 겹친다.
 
-![상위 8개 특징의 계정 내 분포. 두 클래스의 분포 대부분이 겹친다](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-09-22-mimic-vs-nonspeech-acoustics/top_features_violin.png)
+![상위 8개 특징의 계정 내 분포. 두 클래스의 분포 대부분이 겹친다](https://daeunworld.xyz/CDN/AISW_Maestro/2026-09-22-mimic-vs-nonspeech-acoustics/top_features_violin.png)
 
 
 
@@ -167,7 +167,7 @@ mimic이 사람 음역대(85~300Hz)로 이동한다는 가설은 이 데이터�
 - 세션 내부로 조건을 좁히면 0.648로 감소한다. 신호의 일부는 세션 요인일 수 있다
 - 단어 제한 두 조건에서 모두 분리가 유지되므로, 특정 단어 하나의 검출로는 설명되지 않는다
 
-![분류 점수 분포. Perch만 분리 경향을 보이고 해석 특징은 겹친다](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-09-22-mimic-vs-nonspeech-acoustics/oof_score_distributions.png)
+![분류 점수 분포. Perch만 분리 경향을 보이고 해석 특징은 겹친다](https://daeunworld.xyz/CDN/AISW_Maestro/2026-09-22-mimic-vs-nonspeech-acoustics/oof_score_distributions.png)
 
 두 소리를 구분하는 정보는 클립 안에 분명히 있다. 그 정보는 미세한 스펙트럼-시간 패턴에 분산되어 있다. 피치나 리듬 같은 단일 음향축으로는 환원되지 않는다. 사람이 "말 같다"고 느끼는 판단은 여러 단서의 종합이기 때문일 수 있다. 
 
@@ -177,7 +177,7 @@ mimic이 사람 음역대(85~300Hz)로 이동한다는 가설은 이 데이터�
 
 분류 점수의 양 극단(오분류 극단 클립)을 스펙트로그램으로 확인했다.
 
-![혼동 극단 사례. 위 행은 mimic처럼 점수가 높은 non_speech, 아래 행은 non_speech처럼 점수가 낮은 mimic이다](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-09-22-mimic-vs-nonspeech-acoustics/confusable_spectrograms.png)
+![혼동 극단 사례. 위 행은 mimic처럼 점수가 높은 non_speech, 아래 행은 non_speech처럼 점수가 낮은 mimic이다](https://daeunworld.xyz/CDN/AISW_Maestro/2026-09-22-mimic-vs-nonspeech-acoustics/confusable_spectrograms.png)
 
 - 위 행(non_speech인데 고점수): 하모닉 스택과 음절형 반복 구조를 보인다. 말과 유사한 비발화다
 - 아래 행(mimic인데 저점수): 브로드밴드 잡음이 지배하고 신호 대 잡음비(SNR)가 낮다. 잡음 속의 모사 발성이다
@@ -189,7 +189,7 @@ mimic이 사람 음역대(85~300Hz)로 이동한다는 가설은 이 데이터�
 
 전형 사례와 혼동 사례를 계정별로 나란히 보면 차이가 더 선명하다.
 
-![대표 사례와 혼동 사례. 전형 mimic은 포먼트형 하모닉 스윕, 전형 non_speech는 브로드밴드 스쿼크를 보인다](https://cdn.jsdelivr.net/gh/splanky0314/CDN/AISW_Maestro/2026-09-22-mimic-vs-nonspeech-acoustics/spectrogram_examples.png)
+![대표 사례와 혼동 사례. 전형 mimic은 포먼트형 하모닉 스윕, 전형 non_speech는 브로드밴드 스쿼크를 보인다](https://daeunworld.xyz/CDN/AISW_Maestro/2026-09-22-mimic-vs-nonspeech-acoustics/spectrogram_examples.png)
 
 
 
