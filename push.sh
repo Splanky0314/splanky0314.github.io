@@ -5,13 +5,16 @@ set -Eeuo pipefail
 # 게시 흐름:
 # 1. stage된 블로그 글만 확인한다.
 # 2. 글 안의 로컬 이미지를 CDN 저장소로 옮기고 이미지 링크를 CDN URL로 바꾼다.
-# 3. CDN 변경을 먼저 commit/push한 뒤, 이 블로그 저장소를 commit/push한다.
+# 3. CDN 변경을 먼저 commit/push하고, GitHub Pages에서 이미지가 열릴 때까지 기다린다.
+# 4. 이미지가 모두 열리면 이 블로그 저장소를 commit/push한다.
 # 이 스크립트를 직접 실행하는 것은 두 저장소 push를 승인한 것으로 간주한다.
 readonly SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 readonly LOG_FILE="$SCRIPT_DIR/push.log"
 readonly COMMIT_MESSAGE="${*:-$(LC_TIME=C date '+%Y-%m-%d %H:%M:%S %z') commit}"
 readonly CDN_DIR="${DAEUNWORLD_CDN_DIR:-/Users/daeunkim/Dev/DaeunWorld-CDN}"
 readonly CDN_HELPER="$SCRIPT_DIR/scripts/cdnize_post_images.rb"
+readonly CDN_CHECKER="$SCRIPT_DIR/.agents/skills/daeunworld-post-importer/scripts/check_cdn_images.py"
+readonly CDN_TIMEOUT="${DAEUNWORLD_CDN_TIMEOUT:-300}"
 
 cd -- "$SCRIPT_DIR"
 
@@ -222,6 +225,32 @@ cdnize_staged_post_images() {
   fi
 }
 
+# GitHub Pages 배포가 끝나기 전에는 새 이미지가 404를 반환한다.
+# stage된 글의 이미지가 모두 열릴 때까지 기다리고, 열리지 않으면 글을 commit하지 않고 중단한다.
+verify_staged_post_images() {
+  local staged_posts_file
+  local path
+  local failed=0
+
+  staged_posts_file="$(new_temp_file)"
+  collect_staged_posts "$staged_posts_file"
+  [[ -s "$staged_posts_file" ]] || return 0
+
+  echo "== Check CDN images =="
+  while IFS= read -r -d '' path; do
+    echo "$path"
+    if ! PYTHONDONTWRITEBYTECODE=1 python3 "$CDN_CHECKER" "$path" --timeout "$CDN_TIMEOUT"; then
+      failed=1
+    fi
+  done <"$staged_posts_file"
+
+  if [[ "$failed" -ne 0 ]]; then
+    echo "Error: some post images are not available, so the blog was not committed or pushed." >&2
+    echo "Fix the images listed above, or wait for the CDN deployment, then run push.sh again." >&2
+    exit 1
+  fi
+}
+
 if ! git rev-parse --is-inside-work-tree >/dev/null 2>&1; then
   echo "Error: $SCRIPT_DIR is not inside a Git repository." >&2
   exit 1
@@ -232,13 +261,20 @@ if [[ ! -x "$CDN_HELPER" ]]; then
   exit 1
 fi
 
+if [[ ! -f "$CDN_CHECKER" ]]; then
+  echo "Error: CDN image checker is missing: $CDN_CHECKER" >&2
+  exit 1
+fi
+
 require_command git
+require_command python3
 
 echo "== Git status =="
 git status --short
 
 # 아래 블로그 commit 전에 CDN 파일을 추가하고, 치환된 글을 다시 stage할 수 있다.
 cdnize_staged_post_images
+verify_staged_post_images
 
 if git diff --cached --quiet; then
   echo "No staged changes to commit. Pushing the current branch."
