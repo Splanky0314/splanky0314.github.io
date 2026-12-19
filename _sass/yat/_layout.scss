@@ -765,15 +765,21 @@ html {
     }
   }
 
+  li {
+    display: flex;                    // DE 수정 (날짜/제목 열 정렬, 인라인 공백 제거)
+    align-items: baseline;
+  }
+
   .post-meta {
+    flex: 0 0 7.5em;                  // DE 수정 (날짜 칸 고정폭 → 제목 시작점 통일)
     font-size: 13px;                  // DE 수정 (22px -> 13px, 위계 정상화)
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
     color: $grey-color;
-    margin-right: 12px;               // DE 수정 (제목과 간격)
   }
 
   li a {
     &.post-link {
-      margin-left: 5px;
       font-weight: 500;               // DE 수정 (제목 강조)
     }
 
