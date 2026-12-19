@@ -4,7 +4,7 @@ title: "[Run Track 연사 후기] PyTorch Day Korea 2026"
 subheading: "앵무새가 말을 따라 했는지 어떻게 알 수 있을까? 앵무새 말 가르치기 앱 BuddyBird"
 author: Daeun
 categories: AISW_Maestro
-date: 2026-12-20 00:00:00 +0900
+date: 2026-11-21 00:00:00 +0900
 description: "PyTorch Day Korea 2026 Run Track 연사로 참여해, 버디버드 앱의 앵무새 소리 판별 모델과 단어 모사 판정 모델을 소개했습니다."
 banner: "https://daeunworld.xyz/CDN/AISW_Maestro/AISW_Maestro_background.png"
 image:
