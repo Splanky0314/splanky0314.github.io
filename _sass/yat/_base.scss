@@ -144,7 +144,7 @@ blockquote {
   background-color: #f7f7f8;                  // DE 수정 (배경 채움 추가)
   margin: 32px 0;
   padding: 16px 16px 16px $spacing-unit;      // DE 수정 (좌측 여백 확보)
-  @include relative-font-size(1.05);          // DE 수정 (1.125 -> 1.05)
+  font-size: inherit;                         // DE 수정 (1.05배=14.7px -> 본문과 같은 크기)
   // font-style: italic 및 letter-spacing: -1px 제거 (한글 가독성)
 
   > :last-child {

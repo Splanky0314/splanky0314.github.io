@@ -476,6 +476,17 @@ html {
       margin-bottom: 24px;
     }
 
+    // DE 수정: 위의 문단/제목 여백이 인용구 안쪽 첫·끝 요소에 남지 않도록 제거
+    blockquote {
+      > :first-child {
+        margin-top: 0;
+      }
+
+      > :last-child {
+        margin-bottom: 0;
+      }
+    }
+
     hr {
       height: 1px;
       background-color: #ebebeb;
