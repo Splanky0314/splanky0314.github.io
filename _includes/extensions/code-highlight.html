@@ -12,21 +12,32 @@
 {%- assign badge_enabled = return -%}
 
 {%- assign name = 'code_badge.color' -%}
-{%- include functions.html func='get_value' default='#fff' -%}
+{%- include functions.html func='get_value' default='#8f8b86' -%}
 {%- assign badge_color = return -%}
 
 {%- assign name = 'code_badge.background_color' -%}
-{%- include functions.html func='get_value' default='#ff4e00' -%}
+{%- include functions.html func='get_value' default='transparent' -%}
 {%- assign badge_background_color = return -%}
 
 {%- assign name = 'code_badge.text_transform' -%}
-{%- include functions.html func='get_value' default='uppercase' -%}
+{%- include functions.html func='get_value' default='none' -%}
 {%- assign badge_text_transform = return -%}
 
 <script>
 // Init highlight js
 document.addEventListener('DOMContentLoaded', function(event) {
   var els = document.querySelectorAll('pre code')
+
+  // 코드박스 우측 상단에 표시할 언어 이름
+  var langNames = {
+    plaintext: 'Plain text', text: 'Plain text', cpp: 'C++', js: 'JavaScript', javascript: 'JavaScript',
+    ts: 'TypeScript', typescript: 'TypeScript', jsx: 'JSX', tsx: 'TSX', json: 'JSON', html: 'HTML', css: 'CSS',
+    scss: 'SCSS', sql: 'SQL', yaml: 'YAML', yml: 'YAML', xml: 'XML', sh: 'Shell', py: 'Python'
+  };
+
+  function displayName(lang) {
+    return langNames[lang] || lang.charAt(0).toUpperCase() + lang.slice(1);
+  }
 
   function addLangData(block) {
     var outer = block.parentElement.parentElement.parentElement;
@@ -46,7 +57,7 @@ document.addEventListener('DOMContentLoaded', function(event) {
       lang = lang.substr(9);
     }
     block.setAttribute('class', 'hljs ' + lang);
-    block.parentNode.setAttribute('data-lang', lang);
+    block.parentNode.setAttribute('data-lang', displayName(lang));
   }
 
   function addBadge(block) {
@@ -74,15 +85,18 @@ document.addEventListener('DOMContentLoaded', function(event) {
   /* code language badge */
   pre.badge::before {
     content: attr(data-lang);
+    font-size: .8em;
     color: {{badge_color}};
     background-color: {{badge_background_color}};
-    padding: 0 .5em;
-    border-radius: 0 2px;
+    font-family: "Pretendard Variable", Pretendard, -apple-system, sans-serif;
+    line-height: 1;
+    padding: 12px 14px;
     text-transform: {{badge_text_transform}};
-    text-align: center;
+    text-align: right;
     min-width: 32px;
     display: inline-block;
     position: absolute;
+    top: 0;
     right: 0;
   }
 

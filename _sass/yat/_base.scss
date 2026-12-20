@@ -106,11 +106,6 @@ li {
  */
 h1, h2, h3, h4, h5, h6 {
   font-weight: $base-font-weight * 1.5; // DE 수정예정
-
-  // DE 수정: 제목 안 인라인 코드는 고정 px 대신 상대(em) 크기로 제목에 맞춤
-  code {
-    font-size: 0.9375em;
-  }
 }
 
 /**
@@ -163,7 +158,7 @@ blockquote {
  */
 pre,
 code {
-  @include relative-font-size(0.9375);
+  font-size: 0.9em;  // DE 수정: 고정 px(13.1px) 대신 본문 크기 기준 (코드박스 16.2px)
   color: $text-color;
   // JetBrains Mono 웹폰트(코드블럭 있는 페이지에서만 로드) + 기기별 고정폭 폴백 (macOS/iOS: SF Mono·Menlo, Windows: Consolas, Android: Roboto Mono)
   font-family: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, "Roboto Mono", "Courier New", monospace;
@@ -171,23 +166,44 @@ code {
 }
 
 *:not(pre) > code {
-  padding: 3px 6px;
-  border-radius: 3px;
-  background-color: #eee;
-  margin: 0 5px;
+  font-size: 0.9375em;  // DE 수정: 고정 px(13.1px) 대신 주변 글자(본문·제목·표 등) 크기에 맞춤
+  // DE 수정: 한글은 본문과 같은 Pretendard로 표시 (영문·숫자는 고정폭 유지)
+  font-family: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, "Roboto Mono", "Courier New", "Pretendard Variable", Pretendard, monospace;
+  padding: 1px 6px;  // DE 수정 (3px -> 1px, 배경 상자가 위아래 줄에 달라붙지 않게)
+  line-height: 1;         // DE 수정: 코드가 있는 줄만 높아지지 않게
+  word-spacing: -0.25em;  // DE 수정: 고정폭 글꼴의 넓은 띄어쓰기를 본문에 가깝게
+  border-radius: 4px;
+  color: #c7372f;             // DE 수정 (본문색 -> 붉은색)
+  background-color: #f1f1ef;  // DE 수정 (#eee -> #f1f1ef)
+  margin: 0 2px;        // DE 수정 (5px -> 2px, 뒤따르는 조사와 떨어져 보이지 않게)
+  overflow-wrap: break-word;  // DE 수정: 긴 주소 등이 모바일 화면 밖으로 넘치지 않게
 }
 
 pre {
   overflow-x: auto;
   position: relative;
-  background-color: #f0f0f0;
+  color: #e0dfdd;
+  background-color: #202020;  // DE 수정: 노션 느낌의 회색 상자 (라이트 모드에서도 어둡게 유지)
+  border-radius: 10px;
   line-height: 1.6;  // 코드블럭 행간 (가독성)
+
+  // em 크기가 중첩되어 두 번 줄어들지 않도록 안쪽은 pre 크기를 그대로 사용
+  code, pre {
+    font-size: inherit;
+    color: inherit;
+  }
 
   > code {
     display: inline-block;
-    padding: 20px!important;
+    padding: 32px 22px!important;  // DE 수정: 우측 상단 언어 표시와 겹치지 않게 위아래 여백 확보
     background-color: transparent;
     border: 0;
+
+    // highlight.js 테마(atom-one-dark)의 상자색·기본 글자색 대신 pre의 색을 사용
+    &.hljs {
+      color: inherit;
+      background: transparent;
+    }
   }
 
   table, pre {

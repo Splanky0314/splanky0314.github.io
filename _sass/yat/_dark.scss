@@ -27,8 +27,8 @@ html[data-theme="dark"]  {
   }
 
   *:not(pre) > code {
-    color: $dark-text-color;
-    background-color: #454545;
+    color: #cf5148;             // DE 수정 (회색 -> 붉은색)
+    background-color: #252525;  // DE 수정 (#454545 -> #252525)
   }
 
   blockquote {

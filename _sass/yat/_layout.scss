@@ -426,6 +426,7 @@ html {
     overflow-wrap: normal;
     word-wrap: normal;
     word-break: normal;
+    line-height: 1.7;  // DE 수정: 벨로그와 같은 줄 높이 (사이트 공통 1.75 대신 본문에만 적용)
 
     h2 {
       @include relative-font-size(2.28);  // DE 수정 (기본값=2)
@@ -444,10 +445,10 @@ html {
     }
 
     h4 {
-      @include relative-font-size(1.25);
+      @include relative-font-size(1.45);  // DE 수정 (1.25=17.5px는 본문 18px보다 작음)
 
       @include media-query($on-laptop) {
-        @include relative-font-size(1.125);
+        @include relative-font-size(1.3);  // DE 수정 (1.125=15.75px -> 18.2px)
       }
     }
 
@@ -468,12 +469,48 @@ html {
       height: auto;
     }
 
+    // DE 수정: 블록 간격을 벨로그 비율에 맞춤 (문단 사이 = 글자 크기 1배)
     h2, h3, h4, h5, h6 {
-      margin: 60px 0 19px;
+      margin: 32px 0 18px;
+      line-height: 1.3;
     }
 
-    p, hr {
-      margin-bottom: 24px;
+    h2 {
+      margin-top: 48px;
+    }
+
+    h3 {
+      margin-top: 40px;
+    }
+
+    p, ul, ol, dl {
+      margin-bottom: 18px;
+    }
+
+    // 항목 사이에 빈 줄이 있는 목록도 다른 목록과 같은 간격으로
+    li > p {
+      margin-bottom: 8px;
+    }
+
+    li > ul, li > ol {
+      margin-bottom: 0;
+    }
+
+    table, pre {
+      margin-top: 18px;
+      margin-bottom: 18px;
+    }
+
+    blockquote {
+      margin: 24px 0;
+    }
+
+    pre table, pre pre {
+      margin: 0;
+    }
+
+    hr {
+      margin: 32px 0;
     }
 
     // DE 수정: 위의 문단/제목 여백이 인용구 안쪽 첫·끝 요소에 남지 않도록 제거
