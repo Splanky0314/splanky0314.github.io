@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[과학기정통부장관 인증서] AI·SW마에스트로 17기 우수자 선정 🏆"
+title: "[과기정통부장관 인증서] AI·SW마에스트로 17기 우수자 선정 🏆"
 subheading: "AI·SW마에스트로 제17기 서울센터 우수자 선정"
 author: Daeun
 categories: AISW_Maestro
