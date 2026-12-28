@@ -22,20 +22,23 @@ contacts:
     url: "https://www.instagram.com/_da._xxn/"
 
 # detail은 없으면 생략합니다.
-career:
+education:
+  - title: "서강대학교 컴퓨터공학과 23학번"
+    period: "2023 ~ 현재"
+  - title: "미국 University at Buffalo 교환학생"
+    period: "2025"
+  - title: "한민고등학교 7기 졸업"
+    period: "2020 ~ 2022"
+    detail: "기숙사형 고교, 정보분과"
+
+# detail은 없으면 생략합니다.
+experience:
   - title: "AI·SW 마에스트로 17기"
     period: "2026"
     detail: "우수자(과기정통부 장관 인증서), 우수 프로젝트(상위 10%) 선정 / 과학기술정보통신부, 한국정보산업연합회"
-  - title: "미국 University at Buffalo 교환학생"
-    period: "2025"
   - title: "KORUS 한미 첨단분야 청년교류 장학생 3기"
     period: "2025"
     detail: "장학금 1,100만 원, 첨단산업 답사(NYU AI & Nanotech & Robotics) / 산업통상자원부, 한국산업기술진흥원"
-  - title: "서강대학교 컴퓨터공학과 23학번"
-    period: "2023 ~ 현재"
-  - title: "한민고등학교 7기 졸업"
-    period: "2020 ~ 2022"
-    detail: "정보분과"
 
 # detail과 url은 없으면 생략합니다.
 projects:
@@ -53,7 +56,7 @@ projects:
     description: "사용자의 LLM이 파악한 성격과 취향으로 AI 아바타를 만들고, 두 아바타의 대화를 주선자 Agent가 케미 점수로 평가합니다."
   - title: "데이터센터 지능형 냉각/전력 최적화 시스템"
     period: "2026"
-    detail: "서강대 캡스톤디자인"
+    detail: "서강대 캡스톤디자인, KCC 2026 우수상 수상"
     description: "IT 부하 예측, 강화학습 기반 냉각 제어, PUE 최적화를 통해 데이터센터 에너지 효율을 개선합니다."
     url: "https://github.com/KKapStone/Green-IDC-Optimizer"
   - title: "Portfolio Backtesting Platform"
@@ -87,10 +90,27 @@ projects:
 
   <div class="info-main">
 
-    <section id="career" class="info-section">
-      <h2>Career</h2>
+    <section id="education" class="info-section">
+      <h2>Education</h2>
       <ul class="info-list">
-        {%- for item in page.career %}
+        {%- for item in page.education %}
+        <li>
+          <div class="info-row">
+            <h3>{{ item.title | escape }}</h3>
+            <span class="info-period">{{ item.period | escape }}</span>
+          </div>
+          {%- if item.detail %}
+          <p class="info-sub">{{ item.detail | escape }}</p>
+          {%- endif %}
+        </li>
+        {%- endfor %}
+      </ul>
+    </section>
+
+    <section id="experience" class="info-section">
+      <h2>Experience</h2>
+      <ul class="info-list">
+        {%- for item in page.experience %}
         <li>
           <div class="info-row">
             <h3>{{ item.title | escape }}</h3>

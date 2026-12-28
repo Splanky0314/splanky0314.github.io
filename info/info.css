@@ -1,4 +1,4 @@
-/* Info page: 왼쪽 프로필은 고정되고 오른쪽 Career, Projects만 스크롤된다.
+/* Info page: 왼쪽 프로필은 고정되고 오른쪽 Education, Experience, Projects만 스크롤된다.
    폰트와 배경은 테마(body)를 상속하고, 다크 모드는 html[data-theme="dark"]로 분기한다. */
 
 .info-page {
@@ -114,7 +114,7 @@ html[data-theme="dark"] .info-page {
   font-size: 15px;
 }
 
-/* Career, Projects */
+/* Education, Experience, Projects */
 .info-section {
   scroll-margin-top: 102px;
 }
