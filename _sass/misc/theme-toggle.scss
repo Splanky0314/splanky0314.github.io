@@ -1,6 +1,6 @@
 .theme-toggle {
   position: relative;
-  width: $base-font-size * 7.65;
+  width: 112px;
   margin-top: 10px;
   margin-right: 60px;
   margin-left: auto;
@@ -26,29 +26,24 @@
   }
 
   .names {
-    font-size: 1em;
-    font-weight: bolder;
-    width: 76%;
-    margin-left: 12%;
+    font-size: 13px;
+    font-weight: 600;
     position: relative;
-    display: flex;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
     user-select: none;
   }
 
   .names p {
     margin-bottom: 0;
-    line-height: 24px;
-    opacity: .5;
+    line-height: 26px;
+    text-align: center;
+    color: #868686;
+    transition: color .2s;
   }
 
   label .light {
-    color: #868686;
-    margin-left: -0.2em;
-  }
-
-  label .dark {
-    color: #b9b9b9;
+    color: #34323D;
   }
 
   [type="checkbox"] {
@@ -62,11 +57,11 @@
   }
 
   [type="checkbox"]:checked ~ label .dark {
-    color: #ddd;
+    color: #eee;
   }
 
   [type="checkbox"]:checked ~ label .light {
-    color: #ccc;
+    color: #868686;
   }
 
   @include media-query(1024px) {
@@ -74,11 +69,11 @@
   }
 
   @include media-query($on-palm) {
-    width: $base-font-size * 6.65;
+    width: 104px;
     margin-right: 20px;
 
     .names {
-      font-size: .85em;
+      font-size: 12px;
     }
   }
 }
