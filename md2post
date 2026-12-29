@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# scripts/md2post.py의 짧은 실행 이름. 사용법: ./md2post 초안.md
+exec python3 "$(dirname -- "${BASH_SOURCE[0]}")/scripts/md2post.py" "$@"

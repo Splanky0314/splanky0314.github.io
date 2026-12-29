@@ -1,25 +1,27 @@
 # Daeun World
 
-개발, IT 문제 해결, 제품 리뷰와 기록을 다루는 개인 Jekyll 블로그입니다.
+개발하면서 만난 문제와 프로젝트, 배운 것을 기록하는 김다은(splanky0314)의 개인 블로그입니다.
 
-- 운영 주소: <http://daeunworld.xyz>
-- 저장소: <https://github.com/Splanky0314/splanky0314.github.io>
-- 기반 테마: [jekyll-theme-yat](https://github.com/jeffreytse/jekyll-theme-yat)
+**[daeunworld.xyz](https://daeunworld.xyz)** · [소개](https://daeunworld.xyz/info/info.html) · [카테고리](https://daeunworld.xyz/categories.html) · [RSS](https://daeunworld.xyz/feed.xml)
+
+[![분홍색 꽃 두 송이와 빨간 웃는 표정이 있는 Daeun World의 선인장 사진](assets/images/social/daeun-world.jpg)](https://daeunworld.xyz)
 
 ## 로컬 실행
 
-Ruby 버전은 `.ruby-version`을 따릅니다.
+Ruby 버전은 [`.ruby-version`](.ruby-version)을 따른다.
 
 ```bash
 bundle install
 bundle exec jekyll serve
 ```
 
-로컬 주소는 <http://localhost:4000>입니다. `_config.yml`을 변경한 경우 서버를 다시 시작해야 합니다.
+<http://localhost:4000>에서 확인한다. `_config.yml`을 수정하면 서버를 다시 시작한다.
 
-## 게시물 작성
+## 글 작성
 
-게시물은 `_posts/<category>/YYYY-MM-DD-title.md`에 저장합니다.
+글은 `_posts/<category>/YYYY-MM-DD-title.md`에 저장한다. `_posts/hidden/`의 글은 빌드에서 제외한다.
+
+front matter 형식은 다음과 같다.
 
 ```yaml
 ---
@@ -28,38 +30,54 @@ title: "글 제목"
 subheading: "선택 사항"
 author: Daeun
 categories: CategoryName
+description: "본문 내용을 근거로 작성한 1~2문장 요약"
+image:
+  path: "https://daeunworld.xyz/CDN/CategoryName/YYYY-MM-DD-title/cover.jpg"
+  alt: "대표 이미지 설명"
 banner: "https://example.com/banner.jpg"
 tags: tag1 tag2
 ---
 ```
 
-게시 전 다음 명령으로 결과물을 확인합니다.
+## 초안 변환
+
+`md2post`는 Markdown 초안을 front matter 형식의 글로 변환한다. 초안의 로컬 이미지는 CDN 저장소에 복사한다.
 
 ```bash
-bundle exec jekyll build
+./md2post 초안.md
 ```
 
-`main` 브랜치에 push하면 GitHub Pages가 사이트를 빌드하고 배포합니다.
+| 옵션 | 동작 |
+| --- | --- |
+| `-y` | 입력 없이 기본값과 옵션 값으로 저장, CDN push는 제외 |
+| `--push` | 확인 없이 CDN 저장소 커밋 및 push |
 
-## 유지보수
+나머지 옵션은 `./md2post -h`로 확인한다.
 
-배포 전에는 생성된 HTML의 이미지·내부 링크·검색 메타데이터를 검사합니다.
-외부 이미지 검사는 네트워크 연결이 필요하며 HTTP 오류와 이미지가 아닌 응답도 확인합니다.
+## 게시
+
+게시할 글을 stage하고 `push.sh`를 실행한다.
+
+```bash
+git add _posts/<category>/YYYY-MM-DD-title.md
+./push.sh "커밋 메시지"
+```
+
+커밋 메시지를 생략하면 실행 시각으로 커밋한다. `push.sh`는 확인 없이 CDN 저장소, 블로그 저장소 순서로 push한다. CDN 이미지 URL이 200을 반환해야 블로그 저장소를 커밋한다.
+
+예전 글 일부는 `CDN@<commit>/...` 고정 URL을 사용한다. URL에서 `@<commit>`을 제거하면 404가 발생하기 때문에 URL을 그대로 유지한다. CDN 파일을 삭제하기 전에 공개 글의 참조를 확인한다.
+
+## 빌드 점검
+
+빌드 결과의 이미지, 내부 링크, 검색 메타데이터를 점검하는 명령은 다음과 같다.
 
 ```bash
 bundle exec jekyll build --destination /tmp/daeunworld-build
 python3 scripts/audit_site.py /tmp/daeunworld-build --check-remote --output /tmp/daeunworld-seo.json
 ```
 
-2026-07-11 변경에서 삭제되거나 이름이 바뀐 예전 글의 이미지는 변경 전 커밋
-`3e5253a4bbb7218a6a8c747afbcd60d0de3b323d`의 고정 URL로 복구했습니다.
-이 이미지들의 `CDN@<commit>/...` 주소에서 커밋을 제거하면 다시 404가 발생합니다.
-CDN 파일을 정리할 때는 공개 글의 참조와 과거 버전 URL의 접근 가능 여부를 먼저 확인합니다.
-
-외부 링크 검사는 GitHub Actions의 `External link report` 워크플로가 매주 실행합니다. 결과는 워크플로 실행 요약과 artifact에서 확인할 수 있습니다. 수동 실행도 가능합니다.
-
-`_posts/hidden/`은 Git에서 제외된 로컬 보관 영역입니다. Jekyll 로컬 빌드에는 포함되므로 외부 공유용 빌드 결과를 배포할 때 주의해야 합니다.
+`https://daeunworld.xyz/CDN/...` 이미지는 정상이어도 `missing_image`로 표시된다. 이때 종료 코드는 1이다. `missing_image` 항목만 남으면 표시된 URL에 직접 접속해 확인한다.
 
 ## 라이선스
 
-테마 원본은 MIT License를 따릅니다. 자세한 내용은 `LICENSE.txt`를 참고하세요.
+[jekyll-theme-yat](https://github.com/jeffreytse/jekyll-theme-yat)을 바탕으로 수정했다. 테마 원본은 MIT License를 따른다. 자세한 내용은 [LICENSE.txt](LICENSE.txt)에 있다.
