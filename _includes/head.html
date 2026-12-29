@@ -30,6 +30,9 @@
   {%- if jekyll.environment == 'production' and site.google_analytics -%}
   {%- include extensions/google-analytics.html -%}
   {%- endif -%}
+  {%- if rendered_content contains 'language-mermaid' -%}
+  {%- include extensions/mermaid.html -%}
+  {%- endif -%}
   {%- if has_code_block -%}
   {%- include extensions/code-highlight.html -%}
   {%- endif -%}

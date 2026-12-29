@@ -1,9 +1,9 @@
 <script
-  src="//cdnjs.cloudflare.com/ajax/libs/photoswipe/5.3.7/umd/photoswipe-lightbox.umd.min.js" async></script>
+  src="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/5.3.7/umd/photoswipe-lightbox.umd.min.js" defer></script>
 <script
-  src="//cdnjs.cloudflare.com/ajax/libs/photoswipe/5.3.7/umd/photoswipe.umd.min.js" async></script>
+  src="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/5.3.7/umd/photoswipe.umd.min.js" defer></script>
 <link
-  href="//cdnjs.cloudflare.com/ajax/libs/photoswipe/5.3.7/photoswipe.min.css"
+  href="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/5.3.7/photoswipe.min.css"
   rel="stylesheet"
 />
 <style>
@@ -14,39 +14,25 @@
 
 <script>
   function initPhotoSwipe() {
-    let customOptions = {};
-
-    try {
-      const data = `{{ site.photo_previewer }}`.replaceAll("=>", ":");
-      customOptions = JSON.parse(data);
-    } catch (e) {
-      console.error("Invalid custom photo previewer options! " + e.message);
+    if (!window.PhotoSwipeLightbox || !window.PhotoSwipe) {
+      return;
     }
 
     // Define object and gallery options
-    const options = Object.assign(
-      {
-        gallery: "section.main",
-        children: "a.photo-swipe",
-        photo_scale: 2,
-        // dynamic import is not supported in UMD version
-        pswpModule: PhotoSwipe,
-      },
-      customOptions
-    );
+    const options = {
+      gallery: "section.main",
+      children: "a.photo-swipe",
+      photo_scale: 2,
+      // dynamic import is not supported in UMD version
+      pswpModule: PhotoSwipe,
+    };
 
     const galleryEl = document.querySelector(options.gallery);
     if (!galleryEl) {
       return;
     }
 
-    const imgEls = [];
-    const els = galleryEl.querySelectorAll("img:not(.emoji)");
-    els.forEach((el) => {
-      if (!imgEls.includes(el)) {
-        imgEls.push(el);
-      }
-    });
+    const imgEls = galleryEl.querySelectorAll("img:not(.emoji)");
 
     if (imgEls.length === 0) {
       return;
@@ -63,7 +49,8 @@
           Math.max(imgEl.naturalHeight, Number(imgEl.getAttribute("height")), imgEl.height) * options.photo_scale
         }"
         data-pswp-caption="${imgEl.getAttribute("caption") || imgEl.alt}"
-        target="_blank">
+        target="_blank"
+        rel="noopener">
         ${imgEl.outerHTML}
       </a>`;
     });

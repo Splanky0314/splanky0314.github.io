@@ -1,0 +1,39 @@
+<style>
+  /* 다크 모드에서도 기본 테마 다이어그램이 읽히도록 밝은 카드 위에 그린다. */
+  .mermaid-diagram {
+    margin: 1.5em 0;
+    padding: 16px;
+    overflow-x: auto;
+    text-align: center;
+    background-color: #fff;
+    border-radius: 8px;
+  }
+</style>
+
+<script>
+// code-highlight.html보다 먼저 등록해서, highlight.js가 블록을 바꾸기 전에 원본 소스를 가져간다.
+document.addEventListener('DOMContentLoaded', function() {
+  var blocks = document.querySelectorAll('pre > code.language-mermaid');
+  if (blocks.length === 0) {
+    return;
+  }
+
+  var nodes = Array.prototype.map.call(blocks, function(code) {
+    var diagram = document.createElement('div');
+    diagram.className = 'mermaid-diagram';
+    diagram.textContent = code.textContent;
+    code.parentElement.replaceWith(diagram);
+    return diagram;
+  });
+
+  import('https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs')
+    .then(function(module) {
+      var mermaid = module.default;
+      mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'strict' });
+      return mermaid.run({ nodes: nodes });
+    })
+    .catch(function(error) {
+      console.error('Mermaid render failed: ' + error.message);
+    });
+});
+</script>

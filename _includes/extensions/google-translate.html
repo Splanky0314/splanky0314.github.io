@@ -15,7 +15,7 @@
       <li>
         <a href="#" class="lang-select" data-lang="{{ item.lang }}">
           {% if item.img %}
-          <img src="{{ item.img }}" title="{{ item.text }}">
+          <img src="{{ item.img }}" alt="{{ item.text }}" title="{{ item.text }}" width="24" height="18">
           {% else %}
             {{ item.text }}
           {% endif %}
@@ -33,16 +33,7 @@
   var applyTimer = null;
 
   function triggerHtmlEvent(element, eventName) {
-    var event;
-    if (document.createEvent) {
-      event = document.createEvent('HTMLEvents');
-      event.initEvent(eventName, true, true);
-      element.dispatchEvent(event);
-    } else {
-      event = document.createEventObject();
-      event.eventType = eventName;
-      element.fireEvent('on' + event.eventType, event);
-    }
+    element.dispatchEvent(new Event(eventName, { bubbles: true }));
   }
 
   function markSelected(target) {
@@ -55,6 +46,27 @@
 
   function translationApplied(lang) {
     return document.cookie.indexOf('googtrans=/{{ lang }}/' + lang) !== -1;
+  }
+
+  function showOriginalPage() {
+    // The translate script only loads on click, so a leftover googtrans cookie
+    // does not mean this page is translated. Google marks translated pages on <html>.
+    var wasTranslated = document.documentElement.classList.contains('translated-ltr') ||
+      document.documentElement.classList.contains('translated-rtl');
+    var parts = window.location.hostname.split('.');
+    var domains = [''];
+
+    // Google Translate can set both a host cookie and a parent-domain cookie.
+    for (var i = 0; i < parts.length - 1; i++) {
+      domains.push('; domain=' + parts.slice(i).join('.'));
+    }
+    domains.forEach(function(domain) {
+      document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + domain;
+    });
+
+    if (wasTranslated) {
+      window.location.reload();
+    }
   }
 
   // Google builds the .goog-te-combo select (and binds its change handler)
@@ -122,25 +134,25 @@
   }
 
   langSelect.addEventListener('click', function(event) {
-    if (!event.target) {
+    var target = event.target.closest('.lang-select');
+    if (!target || !langSelect.contains(target)) {
       return;
     }
 
-    var target = event.target;
-    while (target && target !== langSelect) {
-      if (target.matches('.lang-select')) {
-        break;
-      }
-      target = target.parentElement;
+    pendingLang = target.getAttribute('data-lang');
+    markSelected(target);
+    event.preventDefault();
+
+    if (pendingLang === '{{ lang }}') {
+      pendingLang = null;
+      clearInterval(applyTimer);
+      applyTimer = null;
+      showOriginalPage();
+      return;
     }
 
-    if (target && target.matches('.lang-select')) {
-      pendingLang = target.getAttribute('data-lang');
-      markSelected(target);
-      loadTranslateScript();
-      startApplyLoop();
-      event.preventDefault();
-    }
+    loadTranslateScript();
+    startApplyLoop();
   });
 })();
 </script>

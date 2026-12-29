@@ -53,6 +53,7 @@ plugins:
 exclude:
   - AGENTS.md
   - CLAUDE.md
+  - PRODUCT.md
   - README.md
   - LICENSE.txt
   - todo.md
@@ -60,6 +61,8 @@ exclude:
   - scripts/
   - push.sh
   - push.log
+  # generate_banner_drafts.rb의 검토용 시안 출력 위치
+  - assets/images/banner-drafts/
 
 # _posts/hidden 아래 글은 게시하지 않음 (비공개 보관용)
 defaults:
