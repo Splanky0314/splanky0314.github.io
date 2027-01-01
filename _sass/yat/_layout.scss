@@ -225,8 +225,11 @@ html {
 
   .post-title {
     @include relative-font-size(2.625);
-    letter-spacing: -1px;
-    line-height: 1;
+    // 한글 제목이 붙지 않게 자간과 줄 간격을 넓히고 단어 단위로 줄바꿈
+    letter-spacing: -0.01em;
+    line-height: 1.3;
+    word-break: keep-all;
+    overflow-wrap: break-word;
 
     @include media-query($on-laptop) {
       @include relative-font-size(2.25);
@@ -688,7 +691,7 @@ html {
 
       > :nth-child(1) {
         @include relative-font-size(3.9);
-        letter-spacing: -1px;
+        letter-spacing: -0.01em;
         margin-bottom: 0.1em;
         font-weight: normal;
         transition: 0.2s all;

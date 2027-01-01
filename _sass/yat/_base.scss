@@ -247,7 +247,9 @@ pre {
 table {
   display: block;
   margin-bottom: $spacing-unit;
-  width: 100%;
+  // 내용이 짧으면 내용 너비만큼만, 길면 본문 폭까지 (GitHub 방식)
+  width: max-content;
+  max-width: 100%;
   text-align: $table-text-align;
   color: adjust-color($text-color, $lightness: 5%);
   border-collapse: collapse;
@@ -261,6 +263,9 @@ table {
 
   th, td {
     padding: $spacing-unit * 0.3333333333 $spacing-unit * 0.5;
+    // 한글이 글자 단위로 끊겨 짧은 열이 눌리지 않게 띄어쓰기에서만 줄바꿈
+    word-break: keep-all;
+    overflow-wrap: break-word;
   }
 
   th {
