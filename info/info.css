@@ -123,7 +123,7 @@ html[data-theme="dark"] .info-page {
   margin-top: 56px;
 }
 
-.info-page .info-list li {
+.info-page .info-list > li {
   padding: 18px 0;
   border-bottom: 1px solid var(--info-line);
 }
@@ -142,6 +142,15 @@ html[data-theme="dark"] .info-page {
 
 .info-page .info-desc {
   margin: 6px 0;
+}
+
+.info-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
 @media screen and (max-width: 820px) {
